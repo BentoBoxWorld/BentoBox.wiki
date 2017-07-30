@@ -1,0 +1,107 @@
+This is a planning Wiki (for now). It lists the various plans and ideas around BSkyBlock.
+
+# Concept
+BSkyblock is a skyblock plugin for Bukkit servers. It will aim to provide the same overall functionality as ASkyBlock, its predecessor. It also has the ability to implement the AcidIsland mode.
+
+BSkyBlock will have a core set of functionality with optional additions made available for server admins to select to add to its functionality. These will be called "add-ons" and will function the same as additional plugins.
+
+# Core functionality
+BSkyBlock Core will offer these functions and commands:
+
+- World generation
+- Island spawn creation and management
+- Command handling
+- Island protection (includes ban, lock and changes to protection sizes)
+- Creation, deletion and reseting of of islands (pasting schematics, etc.)
+- Storage of island and player data in a database (YAML or MySQL)
+- Plugin configuration (config.yml)
+- Localization system (languages)
+- Firing events, e.g. new island event
+- Management of island teams, coop and trusting (sizes, adds, removals, changes, permissions, etc.) 
+- Anti-abuse - (entity limiting, stats on islands, cool downs, etc.) 
+- AcidIsland game mode (acid burn, acid rain, procedural creation of starter island)
+- Island cleanup (purging)
+- Chat placeholders
+- GUI panels
+- Add-on/API
+
+# Add-on's
+This functionality will be put into add-ons and will not be in the core plugin:
+
+- Island levels and Top Ten - /island level, /island topten
+- Challenges - /challenge - Shows the GUI for challenges available to the player.
+- Biomes - /island biomes - open the biomes GUI
+- Minishop - /island ms or minishop - Opens the mini-shop where players can buy stuff. Disabled if there is no economy.
+- Team chat - /island teamchat - enables teams to chat among themselves without bothering others. Must be enabled in config.yml and player must be in a team to see the command. Chats can be spied on by admins.
+- Magic cobble gen 
+
+## Core User Commands
+### The /island, /is or /bsb command
+
+/island - generates a new island, opens the GUI or teleports the player to their island, home location or the team island
+
+The command /island by itself can perform the following
+- Generates default island if the player does not have one
+- Shows the new island selection GUI if the player does not have an island
+- Shows Control Panel GUI
+- Teleports player to their island home location
+
+/island help - shows help text
+/island go - teleport to your island
+/island go <number> - teleport to a numbered island home (use /sethome <number> to set)
+/island cp - shows a GUI with useful commands so players do not have to type
+/island expel - Removes a visitor from your island
+/island reset - restarts an island. There is a cool down timer and a max limit on this so that players do not abuse it
+/island lang - allows player to chose their UI language
+/island lock - locks an island so none can enter or teleport into
+/island settings - lists the game settings in a read-only panel
+/island sethome - sets your island home
+/island sethome <number> - sets a numbered home point, up to the max the server allows
+/island spawn - teleport to the island-world spawn, if it exists (set via admin command setspawn)
+/island warps - Lists warps that are available via Welcome Warp Signs
+/island warp <name> - warps to a Welcome Warp Sign. The full name does not have to by typed in (just the first few letters)
+
+### Team-related Commands
+/island invite - Invite a player to join your team. You can only invite one person at a time.
+/island accept or reject - Accepts or rejects an invite. If a player has an island already and accepts, the island will be deleted.
+/island invites - Lists any invites you have pending
+/island team - lists info on the team
+/island leave - leave the team. You will need to type it twice to leave.
+/island kick or remove <name> - only available for the island owner or leader - removes a team member. 
+/island makeleader <name> - Transfers ownership to a team member. Can only be issued by the leader.
+
+### Trust Commands - enables players to help others without having to join their team
+/island trust <player> - Gives a player full access to your island. Notifies other team members and the leader when this happens. Use it wisely.
+/island untrust <player> - Removes trust from player.
+/island trust - lists players you trust.
+/island expel <player> - Removes trust status. Also ejects player from your island.
+
+## Admin Commands
+Access via /bsadmin command:
+
+### Console And Game Available Commands
+- reload - reloads all the configuration files. Use this if you have edited the .yml files.
+- delete <player> - deletes a player's island. 100% permanent, no undo - *warning*
+- purge [TimeInDays] - *warning* very dangerous command. Will remove all old/unused islands where the player has not logged in for X number of days. Strongly recommend you back up the world first and run when no players are online.
+- info <player> - Displays info on a player and their island
+- unregister <player> - Removes a player from an island without deleting the island blocks
+- clearreset <player> - Clears the reset limit for a player
+- clearresetall - Resets every player in the game to the value in config.yml. Use if you change the config.yml value.
+- setrange <leader> <range> - Sets the protection range of the leader's island up to a maximum of the island distance.
+
+### Team Editing Commands
+- team kick <player> - Removes player from any team.
+- team add <player> <leader> - Adds player to the leader's team.
+
+### In-game admin commands
+- register <player> - Registers the closest island to <player>. To use, go to an island and execute the command.
+- setspawn - Sets the spawn point for the world. The spawn area has special rules and protections.
+- tp <player> - Teleport to a player's island
+- unregister - Removes any player registration for the island you are standing on.
+- deleteisland confirm - Deletes the island you are standing on. Note that you must type the full command.
+- info - Provides info on the island that you are standing on.
+- setrange - Sets the range of the island you are on. If the area is spawn, the range can be greater than the island range.
+
+
+
+
