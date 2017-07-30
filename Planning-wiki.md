@@ -8,18 +8,18 @@ BSkyBlock will have a core set of functionality with optional additions made ava
 # Core functionality
 BSkyBlock Core will offer:
 
-- World generation
+- World generation (Island world, Island Nether, Island End; Standard Nether and End; no Nether or End options)
 - Island spawn creation and management
 - Command handling
 - Island protection (includes ban, lock and changes to protection sizes)
+- Island settings GUI
 - Creation, deletion and reseting of of islands (pasting schematics, etc.)
-- Storage of island and player data in a database (YAML or MySQL)
-- Plugin configuration (config.yml)
+- Storage of island and player data in a database and backups (YAML or MySQL)
+- Plugin configuration (config.yml management)
 - Localization system (languages)
 - Firing events, e.g. new island event
 - Management of island teams, coop and trusting (sizes, adds, removals, changes, permissions, etc.) 
-- Anti-abuse - (entity limiting, stats on islands, cool downs, etc.) 
-- AcidIsland game mode (acid burn, acid rain, procedural creation of starter island)
+- Anti-abuse - (cool downs, etc.) 
 - Island cleanup (purging)
 - Chat placeholders
 - GUI panels
@@ -33,7 +33,15 @@ This functionality will be put into add-ons and will not be in the core plugin:
 - Biomes - /island biomes - open the biomes GUI
 - Minishop - /island ms or minishop - Opens the mini-shop where players can buy stuff. Disabled if there is no economy.
 - Team chat - /island teamchat - enables teams to chat among themselves without bothering others. Must be enabled in config.yml and player must be in a team to see the command. Chats can be spied on by admins.
-- Magic cobble gen 
+- Magic cobble gen
+- Temporary island permissions
+- Island Fly
+- Running commands when events happen (start commands, reset commands, etc.)
+- Invincible vistors
+- AcidIsland game mode (acid burn, acid rain, procedural creation of starter island)
+- Entity Limiting (spawn limiting, breeding limits, etc)
+- Island stats for admins
+- Lag reduction options, (e.g. red stone disabling)
 
 ## Core User Commands
 ### The /island, /is or /bsb command
@@ -101,7 +109,6 @@ Access via /bsadmin command:
 - deleteisland confirm - Deletes the island you are standing on. Note that you must type the full command.
 - info - Provides info on the island that you are standing on.
 - setrange - Sets the range of the island you are on. If the area is spawn, the range can be greater than the island range.
-
 
 
 
