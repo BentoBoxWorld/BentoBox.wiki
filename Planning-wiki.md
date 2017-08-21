@@ -15,7 +15,7 @@ BSkyBlock Core will offer:
 - Island settings GUI
 - Creation, deletion and reseting of of islands (pasting schematics, etc.)
 - Storage of island and player data in a database and backups (YAML or MySQL)
-- Plugin configuration (config.yml management)
+- Plugin configuration (config.yml management, and unlike ASkyBlock, most of the changes will automatically be applied)
 - Localization system (languages)
 - Firing events, e.g. new island event
 - Management of island teams, coop and trusting (sizes, adds, removals, changes, permissions, etc.) 
