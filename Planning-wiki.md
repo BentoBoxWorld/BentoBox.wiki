@@ -44,6 +44,7 @@ This functionality will be put into add-ons and will not be in the core plugin:
 - Lag reduction options, (e.g. red stone disabling)
 - Welcome warp signs, /is warps, /is warp <name>
 - Island visual borders
+- Island / Team Chats, /is teamchat, /is islandchat
 
 ## Core User Commands
 ### The /island, /is or /bsb command
