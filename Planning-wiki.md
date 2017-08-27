@@ -71,12 +71,12 @@ The command /island by itself can perform the following
 - spawn - teleport to the island-world spawn, if it exists (set via admin command setspawn)
 
 ### Team-related Commands
-- invite - Invite a player to join your team. You can only invite one person at a time.
+- invite - Invite a player to join your team. You can only invite one person at a time. Only the leader can invite.
 - accept or reject - Accepts or rejects an invite. If a player has an island already and accepts, the island will be deleted.
 - invites - Lists any invites you have pending
 - team - lists info on the team
 - leave - leave the team. You will need to type it twice to leave.
-- kick or remove <name> - only available for the island owner or leader - removes a team member. 
+- kick or remove <name> - only available for the team leader - removes a team member. They are not physically moved. They just are no longer on the team.
 - makeleader <name> - Transfers ownership to a team member. Can only be issued by the leader.
 
 ### Trust Commands - enables players to help others without having to join their team
@@ -99,9 +99,13 @@ Access via /bsadmin command:
 - setrange <leader> <range> - Sets the protection range of the leader's island up to a maximum of the island distance.
 
 ### Team Editing Commands
-- team kick <player> - Removes player from any team.
-- team add <player> <leader> - Adds player to the leader's team.
-- team makeleader <player> - Makes player the leader of the team.
+- team info <player> - lists info on the player's team
+- team add <player1> <player2> - adds player1 to player2's team. If player1 has an island, the island will become unowned.
+- team kick <player> - removes player from the team.
+- team makeleader <player> - makes the player the team leader. The old leader will become a team member.
+- team delete <player> - kicks all the players from the team player is in. The leader remains as the island owner.
+
+Note that you do not have to specify the team leader in these commands. It is inferred.
 
 ### In-game admin commands
 - register <player> - Registers the closest island to <player>. To use, go to an island and execute the command.
@@ -112,4 +116,3 @@ Access via /bsadmin command:
 - info - Provides info on the island that you are standing on.
 - setrange - Sets the range of the island you are on. If the area is spawn, the range can be greater than the island range.
 - reserve <player> - Reserves the spot you are in for this player's next island. Lasts until server restart.
-
