@@ -40,21 +40,21 @@ Last updated Nov 11, 2017
 - Localization system (languages) - YES
 
 ### API
-- Firing events, e.g. new island event
+- Firing events, e.g. new island event - PARTIAL
 
 ### Teams
 
-- Management of island team
-- Coop
-- Trusting
-- Anti-abuse - (cool downs, etc.) 
+- Management of island team - YES
+- Coop - NO
+- Trusting - NO
+- Anti-abuse - (cool downs, etc.)  - NO
 
 ### Other
 
-- Island cleanup (purging)
-- Chat placeholders
-- GUI panels
-- Add-ons / Extended API
+- Island cleanup (purging) - NO
+- Chat placeholders - NO
+- GUI panels - NO
+- Add-ons / Extended API - PARTIAL
 
 ## Add-on's
 This functionality will be put into add-ons and will not be in the core plugin:
