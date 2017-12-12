@@ -1,3 +1,3 @@
-Page under writing. Will be updated soon.
+# Easy & basic addon.yml
 
-- Your BSkyBlock team.
+# Extended addon.yml
