@@ -68,3 +68,7 @@ public class MyAddon extends BSAddon {
   }
 }
 ```
+
+# Use the Addons API
+
+[TODO: link to the different pages detailling how to use Addons API]
