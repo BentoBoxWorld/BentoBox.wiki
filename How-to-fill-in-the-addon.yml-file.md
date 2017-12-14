@@ -1,6 +1,6 @@
 # **Table of contents**
 
-1. [What is this file?](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#what-is-this-file?)
+1. [What is this file?](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#what-is-this-file)
 2. [Mandatory attributes](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#mandatory-attributes)
 3. [Optional attributes](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#optional-attributes)
 
