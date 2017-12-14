@@ -1,13 +1,70 @@
-# Easy & basic addon.yml
+# **Table of contents**
 
-# Extended addon.yml
+1. [What is this file?](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#what-is-this-file?)
+2. [Mandatory attributes](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#mandatory-attributes)
+3. [Optional attributes](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#optional-attributes)
 
-Mandatory attributes aside, there are a few more attributes that can be useful to give more information about your addon to BSkyBlock (if it can be reloaded, e.g.).
+***
+
+# What is this file?
+
+The **addon.yml** file gives precious information about your addon to BSkyBlock when it tries to load it. This file consists in a set of attributes, each one being defined on a new line and without any indentation.
+
+Without this file or if it isn't correctly filled in, BSkyBlock won't load your addon and mark it as `INVALID_DESCRIPTION`.
+
+# Mandatory attributes
+
+- [name](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#name)
+- [main](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#main)
+- [version](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#version)
+
+## name
+
+**Description:** The name of this addon.
+
+**Code:** 
+```yaml
+name: "MySuperAddon"
+```
+
+**Notes:**
+1. Must consist in all alphanumeric characters and underscores (a-z,A-Z,0-9, _).
+2. Spaces are not supported and will be automatically converted to underscores.
+3. It is used to identify the addon inside the entire BSkyBlock's API.
+4. Displayed when the user types `/bsadmin version YourSuperAddon`.
+
+## main
+
+**Description:** Adress that points to the class extending `BSAddon`.
+
+**Code:** 
+```yaml
+main: fr.poslovitch.myaddon.MySuperAddon
+```
+
+**Notes:**
+1. This must contain the full namespace including the class file itself, like Bukkit. Therefore if your namespace is `fr.poslovitch.myaddon`, and your class file is called `MySuperAddon`, this must be `fr.poslovitch.myaddon.MySuperAddon`.
+
+## version
+
+**Description:** The version of your addon. 
+
+**Code:** 
+```yaml
+version: 1.0.0
+```
+
+**Notes:**
+1. Version is an arbitrary string, however the most common format is MajorRelease.MinorRelease.FixRelease (e.g: 3.6.1). 
+2. Displayed when the user types `/bsadmin version YourSuperAddon`.
+
+# Optional attributes
+
+Mandatory attributes aside, there are a few more attributes that can be useful to give more information about your addon to BSkyBlock.
 
 - [authors](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#authors)
 - [description](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#description)
 - [website](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#website)
-- [reloadable](https://github.com/tastybento/bskyblock/wiki/How-to-fill-in-the-addon.yml-file#reloadable)
 
 These attributes are optional.
 
@@ -50,7 +107,3 @@ website: "https://github.com/tastybento/bskyblock"
 **Notes:**
 1. If you have no dedicated website, a link to the addon's GitHub repository should do the job.
 2. Displayed when the user types `/bsadmin version YourSuperAddon`.
-
-## reloadable
-
-Not implemented yet ^^'
