@@ -13,6 +13,7 @@
   - [Placeholders]
   - [Localization]
   - [Databases]
+  - [Flags]
 - [Regular API]
   - [Events]
   - [Javadoc]
