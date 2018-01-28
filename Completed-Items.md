@@ -7,7 +7,7 @@ Last updated Nov 11, 2017
 ### World generation 
 - Island world - YES
 - Island Nether - YES
-- Island End - NO
+- Island End - YES
 - Standard Nether - YES (By default)
 - Standard End - YES (By default)
 
@@ -17,7 +17,7 @@ Last updated Nov 11, 2017
 
 ### Island protection
 
-- Island protection - YES
+- Island protection - NO
 - Ban - NO
 - Lock - NO
 - Changes protection size - NO
