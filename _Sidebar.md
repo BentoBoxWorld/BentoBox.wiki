@@ -5,6 +5,7 @@
 - [Features]
   - [Commands]
   - [Permissions]
+  - [Flags](https://github.com/tastybento/bskyblock/wiki/Flags)
 
 ###### Using BSkyBlock's API
 - [Addons](https://github.com/tastybento/bskyblock/wiki/Getting-started-with-Addons)
@@ -13,7 +14,7 @@
   - [Placeholders]
   - [Localization]
   - [Databases]
-  - [Flags]
+  - [Flags](https://github.com/tastybento/bskyblock/wiki/Edit-Flags-using-Addons)
 - [Regular API]
   - [Events]
   - [Javadoc]
