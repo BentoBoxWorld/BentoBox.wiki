@@ -13,7 +13,7 @@
   - [Commands]
   - [Placeholders]
   - [Localization]
-  - [Databases]
+  - [Databases](https://github.com/tastybento/bskyblock/wiki/Database)
   - [Flags](https://github.com/tastybento/bskyblock/wiki/Edit-Flags-using-Addons)
 - [Regular API]
   - [Events]
