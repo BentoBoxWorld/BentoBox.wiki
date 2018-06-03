@@ -1,0 +1,156 @@
+# Introduction
+
+BSB provides a database for you so you do not have to make one yourself. The BSB database can be chosen to store data in flat file, MySQL or Mongo. You do not have to worry or care about which one is used. BSB's database stores Java Objects by serializing them. For MySQL and Mongo, the java object will be converted to JSON and stored as JSON. For flat file, the object is converted and stored as YAML.
+
+# How To
+
+To store a class in the BSB database do the following:
+
+1. Create a class that extends DataObject
+2. Define the fields of the class
+3. One field must be a string called **uniqueId**. This is the unique id (key) of the object that will be used by the database to identify the object
+5. Expose every field you want to store in the database with an @Expose annotation
+6. Ensure the class has a [zero argument constructor](https://en.wikipedia.org/wiki/Nullary_constructor)
+7. Create a getter and setter for every field
+
+For some field types, especially custom ones, you may have to define your own Adapter class that will handle serialization and deserialization of the field's data.
+
+## Example
+```
+public class Names implements DataObject {
+
+    @Expose
+    private String uniqueId = ""; // name
+    @Expose
+    private UUID uuid;
+    
+    public Names() {}
+    
+    public Names(String name, UUID uuid) {
+        this.uniqueId = name;
+        this.uuid = uuid;
+    }
+    
+    @Override
+    public String getUniqueId() {
+        return uniqueId;
+    }
+
+    @Override
+    public void setUniqueId(String uniqueId) {
+        this.uniqueId = uniqueId;        
+    }
+
+    /**
+     * @return the uuid
+     */
+    public UUID getUuid() {
+        return uuid;
+    }
+
+    /**
+     * @param uuid the uuid to set
+     */
+    public void setUuid(UUID uuid) {
+        this.uuid = uuid;
+    }
+
+
+}
+```
+
+## uniqueID
+
+The DataObject interface contract requires you to implement getUniqueId() and a setUniqueID() methods. The uniqueId is a string that is used to identify the data object in the database. A typical uniqueId is the player's UUID (converted to String). If there is only ever going to be one database object, this uniqueId can be a constant, e.g., "TopTen". The uniqueId only has to be to be unique within the scope of data objects of the type you made. It does not have to be unique for every data object ever.
+
+# Instantiating the database object
+
+Once you have created the data object, you must instantiate it to use it. You do that by creating a new BSBDatabase object with BSkyBlock as the first argument and your class as the second. For example:
+
+`BSBDatabase<Names> names = new BSBDatabase<>(plugin, Names.class);`
+
+# Saving data to the database
+
+To write data to the database, do the following:
+
+1. Create an instance of your database object, in this case the Names class
+2. Put data into it, either via the constructor or using the setters
+3. Save it to the database using the saveObject() method
+
+For example:
+
+`names.saveObject(new Names(user.getName(), user.getUniqueId()));`
+
+You can save multiple objects to the database by repeating the saveObject method calls. If the object has the same uniqueId as a previously saved object, it will be automatically overwritten.
+
+# Loading data from the database
+
+There are two ways to load data - load specific records (objects), or load all the objects of this type.
+
+## Loading a single object
+
+To do this, you must know the uniqueId of the record you want. Then use the loadObject method with the uniqueId as the argument. For example:
+
+`Names loadedName = names.loadObject("tastybento");`
+
+If you know what data you want from the loaded object and you are sure it exists, you can grab it directly:
+
+`UUID uuid = names.loadObject(string).getUuid();`
+
+## Loading all the objects
+
+Sometimes you need to load the whole database into memory so it can be accessed all the time. Try not to do this unless you need it. To load all the objects, use the loadObjects() method. This will load them all in as a List. For example:
+
+`List<UUID> uuids = names.loadObjects();`
+
+Note that loading from a database may take a long time and so should not be done on the main thread during the game. You should be able to load objects in an async thread.
+
+# Checking if an object exists in the database
+
+To check if an object exists, you must have its uniqueId. Check it like this example:
+
+`return names.objectExists("tastybento") ? "he exists in the db" : "who?";'
+
+Checking for object existence can also take a long time, so do not do this on the main thread if you can avoid it. 
+
+# Deleting an object in the database
+
+Removing an object requires that you know the uniqueId. Delete objects like this:
+
+`names.deleteObject("tastybento");`
+
+The method will log an error in the console if it cannot delete the object, but otherwise it will be silent.
+
+Currently, there is no way to delete all objects in the database.
+
+# Closing the database
+
+Database connections are set to auto close when the plugin is disabled, but if you wish to explicitly close the connection to save resources, use this method:
+
+`names.close()`
+
+This will release the connection object's database and any JDBC resources immediately instead of waiting for them to be automatically released.
+
+# Object type support
+
+For MySQL and Mongo, the database uses GSON to serialize the object. This handles most generic object types, but the following Bukkit classes are specifically supported:
+
+* World
+* Location
+* PotionEffectType
+
+The following BSkyBlock-specific class is supported:
+
+* Flag
+
+The following collections are supported with single level arguments:
+
+* Map
+* List
+* Set
+
+Two dimensional (or more) collections are not well supported natively and so may not work. For example:
+
+`Map<String, Map<Integer, List<World>>> complexCollection;`
+
+If you use these type of field, you will need to write your own serializer and deserializer. See the Database Adapter page for how to create these. 
