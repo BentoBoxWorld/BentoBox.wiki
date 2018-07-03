@@ -18,8 +18,8 @@ Last updated July 3rd, 2018
 ### Island protection
 
 - Island protection - YES
-- Ban - No
-- Lock - No
+- Ban - YES
+- Lock - YES
 - Changes protection size - NO
 - Island settings GUI - YES
 - Invincible visitors - Yes
@@ -89,6 +89,7 @@ The command /island by itself can perform the following
 - Teleports player to their island home location - YES
 
 - help - shows help text - YES
+- ban - ban a player from your Island - YES
 - create - creates an island if you don't have one - YES (/is does the same thing if you don't have an island)
 - go - teleport to your island - YES
 - go <number> - teleport to a numbered island home (use /island sethome <number> to set) - YES
@@ -96,7 +97,7 @@ The command /island by itself can perform the following
 - expel - Removes a visitor from your island - NO
 - reset - restarts an island. - YES
 - language - allows player to chose their UI language - YES
-- lock - locks an island so none can enter or teleport into - NO
+- lock - locks an island so none can enter or teleport into - YES
 - settings - lists the game settings, allows setting changes - YES
 - sethome - sets your island home - YES
 - sethome <number> - sets a numbered home point, up to the max the server allows - YES
