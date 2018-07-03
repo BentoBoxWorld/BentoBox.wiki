@@ -1,6 +1,6 @@
 # Implementation Status
 
-Last updated Nov 11, 2017
+Last updated July 3rd, 2018
 
 ## Core Features
 
@@ -17,11 +17,12 @@ Last updated Nov 11, 2017
 
 ### Island protection
 
-- Island protection - NO
-- Ban - NO
-- Lock - NO
+- Island protection - YES
+- Ban - No
+- Lock - No
 - Changes protection size - NO
-- Island settings GUI - NO
+- Island settings GUI - YES
+- Invincible visitors - Yes
 
 ### Island creation
 
@@ -33,10 +34,10 @@ Last updated Nov 11, 2017
 
 - YAML - YES
 - MySQL - YES
+- MongoDB - YES (via add-on)
 
 ### Plugin configuration
-- config.yml - PARTIAL
-- auto-apply changes - NO
+- config.yml - YES
 - Localization system (languages) - YES
 
 ### API
@@ -54,13 +55,13 @@ Last updated Nov 11, 2017
 - Island cleanup (purging) - NO
 - Chat placeholders - NO
 - GUI panels - NO
-- Add-ons / Extended API - PARTIAL
+- Add-ons / Extended API - YES
 
 ## Add-on's
 This functionality will be put into add-ons and will not be in the core plugin:
 
 - Island levels and Top Ten - /island level, /island topten - YES
-- Challenges - /challenge - Shows the GUI for challenges available to the player. - NO
+- Challenges - /challenge - Shows the GUI for challenges available to the player. - YES, unfinished
 - Biomes - /island biomes - open the biomes GUI - NO
 - Minishop - /island ms or minishop - Opens the mini-shop where players can buy stuff. Disabled if there is no economy. - NO
 - Team chat - /island teamchat - enables teams to chat among themselves without bothering others. Must be enabled in config.yml and player must be in a team to see the command. Chats can be spied on by admins. - NO
@@ -68,8 +69,7 @@ This functionality will be put into add-ons and will not be in the core plugin:
 - Temporary island permissions - NO
 - Island Fly - NO
 - Running commands when events happen (start commands, reset commands, etc.) - NO
-- Invincible visitors - NO
-- AcidIsland game mode (acid burn, acid rain, procedural creation of starter island) - NO
+- AcidIsland game mode (acid burn, acid rain, procedural creation of starter island) - Yes
 - Entity Limiting (spawn limiting, breeding limits, etc) - NO
 - Island stats for admins - NO
 - Lag reduction options, (e.g. red stone disabling) - NO
@@ -78,7 +78,7 @@ This functionality will be put into add-ons and will not be in the core plugin:
 - Island / Team Chats, /is teamchat, /is islandchat - NO
 
 ## Core User Commands
-### The /island, /is or /bsb command
+### The /island, /is, /bsadmin or /bsb command
 
 /island - YES
 
@@ -89,17 +89,19 @@ The command /island by itself can perform the following
 - Teleports player to their island home location - YES
 
 - help - shows help text - YES
+- create - creates an island if you don't have one - YES (/is does the same thing if you don't have an island)
 - go - teleport to your island - YES
 - go <number> - teleport to a numbered island home (use /island sethome <number> to set) - YES
 - cp - shows a GUI with useful commands so players do not have to type - NO
 - expel - Removes a visitor from your island - NO
-- reset - restarts an island. There is a cool down timer and a max limit on this so that players do not abuse it
-- lang - allows player to chose their UI language - NO
+- reset - restarts an island. - YES
+- language - allows player to chose their UI language - YES
 - lock - locks an island so none can enter or teleport into - NO
-- settings - lists the game settings in a read-only panel - NO
+- settings - lists the game settings, allows setting changes - YES
 - sethome - sets your island home - YES
 - sethome <number> - sets a numbered home point, up to the max the server allows - YES
 - spawn - teleport to the island-world spawn, if it exists (set via admin command setspawn) - NO
+- team - manage team - YES
 
 ### Team-related Commands
 - invite - Invite a player to join your team. You can only invite one person at a time. Only the leader can invite. - YES
