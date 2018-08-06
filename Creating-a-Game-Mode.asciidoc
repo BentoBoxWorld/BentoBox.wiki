@@ -1,8 +1,6 @@
-= Creating a Game Mode
-
 :toc:
 
-== Introduction
+= Introduction
 A game mode is an add-on like BSkyBlock or AcidIsland. What makes it a game mode add-on is that it will create and register a *world* with BentoBox and supply BentoBox with a WorldSettings class object.
 
 Currently, worlds registered with BentoBox must be over-worlds, but once a world is registered, any associated Nether and End worlds will also belong to this game mode add-on.
@@ -24,7 +22,7 @@ To show how this all works, let's look at the BSkyBlock code (some lines removed
 
 The comments are pretty clear, but the first two calls are to set up the config.yml file and the settings. In this case, we are using the BBConfig class from the BentoBox Configuration API which enables dynamic saving of YAML files with comments. This is a powerful config API. You do *not* have to use it if you do not want to. Instead, you can just use the regular Bukkit-style config system. We used it because it enables us to keep the config.yml file up to date automatically.
 
-== The Settings Class
+= The Settings Class
 
 Let's look at the Settings class (again, some lines have been removed for clarity):
 
@@ -55,7 +53,7 @@ What you see here are a lot of notations followed by the class declaration, foll
 
 Note that by implementing the WorldSetting interface, you will have to @Override a number of getters for mandatory world settings. In the BSkyBlock Settings class almost all of these are loaded from the config file. One exception is the *Optional<Addon> getAddon()*. This must return the add-on instance. Right now, the add-on must set this. In the future, BentoBox may set it.
 
-== Registering the World with BentoBox
+= Registering the World with BentoBox
 
 Now let's take a closer look at the BSkyBlockWorld class mentioned above. This class does three main things:
 
@@ -90,7 +88,7 @@ For schems, (BentoBox's own proprietary schematics file format), you should have
 
 To make schems, use BentoBox's schem command (or BSkyBlock's or AcidIsland's schem command).
 
-== Registering commands
+= Registering commands
 
 After you have registered the world, the associated world/game mode settings and the schems, the next step is to make your add-on do something. If it requires commands, you can make them by extending CompositeCommand. Let's look at how BSkyBlock registers it's top-level command */island* and sub commands under it:
 
@@ -150,7 +148,7 @@ This sets the top-level permission prefix for this and sub-commands. This is use
 
 After that, the command instantiates a number of sub-commands, passing itself as a parameter. These classes will use that parameter as the parent in their respective super() calls.
 
-## Conclusion
+= Conclusion
 
 The above describes what should be done if you are creating a new game mode type add-on. We are continuing to work on the API, so some things may become simpler in the future to accomplish.
 
