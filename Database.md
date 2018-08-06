@@ -1,17 +1,17 @@
 # Introduction
 
-BSB provides a database for you so you do not have to make one yourself. The BSB database can be chosen to store data in flat file, MySQL or Mongo. You do not have to worry or care about which one is used. BSB's database stores Java Objects by serializing them. For MySQL and Mongo, the java object will be converted to JSON and stored as JSON. For flat file, the object is converted and stored as YAML.
+BentoBox provides a database for you so you do not have to make one yourself. The BentoBox database can be chosen to store data in flat file, MySQL or Mongo. You do not have to worry or care about which one is used. BentoBox's database stores Java Objects by serializing them. For MySQL and Mongo, the java object will be converted to JSON and stored as JSON. For flat file, the object is converted and stored as YAML.
 
 # How To
 
-To store a class in the BSB database do the following:
+To store a class in the BentoBox database do the following:
 
 1. Create a class that extends DataObject
 2. Define the fields of the class
 3. One field must be a string called **uniqueId**. This is the unique id (key) of the object that will be used by the database to identify the object
 5. Expose every field you want to store in the database with an @Expose annotation
 6. Ensure the class has a [zero argument constructor](https://en.wikipedia.org/wiki/Nullary_constructor)
-7. Create a getter and setter for every field
+7. Create a getter and setter for every field - most IDEs should be able to do that for you automatically
 
 For some field types, especially custom ones, you may have to define your own Adapter class that will handle serialization and deserialization of the field's data.
 
@@ -61,7 +61,7 @@ public class Names implements DataObject {
 
 ## uniqueID
 
-The DataObject interface contract requires you to implement getUniqueId() and a setUniqueID() methods. The uniqueId is a string that is used to identify the data object in the database. A typical uniqueId is the player's UUID (converted to String). If there is only ever going to be one database object, this uniqueId can be a constant, e.g., "TopTen". The uniqueId only has to be to be unique within the scope of data objects of the type you made. It does not have to be unique for every data object ever.
+The DataObject interface contract requires you to override getUniqueId() and a setUniqueID() methods. The uniqueId is a string that is used to identify the data object in the database. A typical uniqueId is the player's UUID (converted to String). If there is only ever going to be one database object, this uniqueId can be a constant, e.g., "TopTen". The uniqueId only has to be to be unique within the scope of data objects of the type you made. It does not have to be unique for every data object ever.
 
 # Instantiating the database object
 
@@ -73,7 +73,7 @@ Once you have created the data object, you must instantiate it to use it. You do
 
 To write data to the database, do the following:
 
-1. Create an instance of your database object, in this case the Names class
+1. Create an instance of your database object, in this example, the Names class
 2. Put data into it, either via the constructor or using the setters
 3. Save it to the database using the saveObject() method
 
@@ -85,7 +85,7 @@ You can save multiple objects to the database by repeating the saveObject method
 
 # Loading data from the database
 
-There are two ways to load data - load specific records (objects), or load all the objects of this type.
+There are two ways to load data - load specific records (objects) by uniqueId, or load all the objects of this type in one go.
 
 ## Loading a single object
 
