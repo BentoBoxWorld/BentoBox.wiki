@@ -103,7 +103,6 @@ public class IslandCommand extends CompositeCommand {
 
     @Override
     public void setup() {
-        setDescription("commands.island.help.description");
         setOnlyPlayer(true);
         // Permission
         setPermissionPrefix("bskyblock");
