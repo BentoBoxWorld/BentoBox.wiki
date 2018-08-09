@@ -21,7 +21,7 @@ To show how this all works, let's look at the BSkyBlock code (some lines removed
     }
 ----
 
-The comments are pretty clear, but the first two calls are to set up the config.yml file and the settings. In this case, we are using the BBConfig class from the BentoBox Configuration API which enables dynamic saving of YAML files with comments. This is a powerful config API. You do *not* have to use it if you do not want to. Instead, you can just use the regular Bukkit-style config system. We used it because it enables us to keep the config.yml file up to date automatically.
+The comments are pretty clear, but the first two calls are to set up the config.yml file and the settings. In this case, we are using the Config class from the BentoBox Configuration API which enables dynamic saving of YAML files with comments. This is a powerful config API. You do *not* have to use it if you do not want to. Instead, you can just use the regular Bukkit-style config system. We used it because it enables us to keep the config.yml file up to date automatically.
 
 = The Settings Class
 
