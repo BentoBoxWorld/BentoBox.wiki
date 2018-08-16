@@ -6,7 +6,7 @@
   - [Commands]
   - [Permissions]
   - [Flags](https://github.com/BentoBoxWorld/bentobox/wiki/Flags)
-- [Versioning]
+- [Versioning](https://github.com/BentoBoxWorld/bentobox/wiki/Versioning)
 
 ###### Using BentoBox's API
 - [Addons](https://github.com/BentoBoxWorld/bentobox/wiki/Getting-started-with-Addons)
