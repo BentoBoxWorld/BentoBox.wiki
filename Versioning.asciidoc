@@ -1,0 +1,13 @@
+= Table of Contents
+:toc:
+
+= Introduction
+
+BentoBox has used a few different versioning semantics during its development which have not always been compliant with Maven's versioning semantic. However, it now uses the following format.
+
+= Release versioning semantic
+
+[source]
+----
+<API version>.<Major>.<Minor>.<Bug fixes>
+----
