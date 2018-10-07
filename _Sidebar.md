@@ -1,5 +1,5 @@
 ###### Getting started
-- [Setup BentoBox]
+- [Install BentoBox](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox)
 - [Configuration]
 - [List of directories](https://github.com/BentoBoxWorld/bentobox/wiki/List-of-BSkyBlock-directories)
 - [Features]
