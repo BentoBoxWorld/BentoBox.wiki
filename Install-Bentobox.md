@@ -1,1 +1,1 @@
-WIP.
+:us: [:fr:](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox-FR) :de:
