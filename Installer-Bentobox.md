@@ -1,0 +1,1 @@
+:fr: | [:us:](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox) :de:
