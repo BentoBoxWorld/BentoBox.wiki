@@ -1,11 +1,12 @@
 ###### Getting started
 - [Install BentoBox](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox)
 - [Configuration]
-- [List of directories](https://github.com/BentoBoxWorld/bentobox/wiki/List-of-BSkyBlock-directories)
+- [List of directories]
 - [Features]
   - [Commands]
   - [Permissions]
   - [Flags](https://github.com/BentoBoxWorld/bentobox/wiki/Flags)
+  - [Hooks]
 - [Versioning](https://github.com/BentoBoxWorld/bentobox/wiki/Versioning)
 
 ###### Using BentoBox's API
@@ -15,7 +16,7 @@
   - [Placeholders]
   - [Localization]
   - [Databases](https://github.com/BentoBoxWorld/bentobox/wiki/Database)
-  - [Flags](https://github.com/BentoBoxWorld/bentobox/wiki/Edit-Flags-using-Addons)
+  - [Flags]
 - [Creating a Game Mode Add-on](https://github.com/BentoBoxWorld/bentobox/wiki/Creating-a-Game-Mode)
 - [Regular API]
   - [Events]
