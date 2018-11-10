@@ -24,7 +24,7 @@ Maintenant, éteignez votre serveur. Vous pouvez consulter le fichier `config.ym
 
 # Installer des Addons
 
-Les [Addons](https://github.com/BentoBoxWorld/bentobox/wiki/Addons) sont ce qui rend BentoBox si spécial. Cependant, notez que ces **ne sont pas des plugins** : ils **ne se lanceront pas** si vous les mettez dans le dossier `plugins`.
+Les [Addons](https://github.com/BentoBoxWorld/bentobox/wiki/Addons) sont ce qui rend BentoBox si spécial. Cependant, notez que ce **ne sont pas des plugins** : ils **ne se lanceront pas** si vous les mettez dans le dossier `plugins`.
 
 Tout d'abord, vous devez télécharger les Addons que vous voulez ajouter à votre serveur. Les versions officielles peuvent être trouvées dans la [liste des repositories de BentoBoxWorld](https://github.com/BentoBoxWorld) et peuvent être téléchargées à partir de l'onglet `Releases` (ou de [Jenkins](https://ci.codemc.org/job/BentoBoxWorld/) pour les versions de développement **non testées**). Nous mettrons en place un site Web à un moment donné afin qu'il vous soit plus facile de les télécharger.
 
