@@ -140,12 +140,6 @@ setWorld(((BSkyBlock)getAddon()).getIslandWorld());
 
 This is extremely important. It defines the world that this command will operate in. All sub-commands will refer to this using the getWorld() method. 
 
-```
-setPermissionPrefix("bskyblock");
-```
-
-This sets the top-level permission prefix for this and sub-commands. This is used by classes such as the help classes and tabComplete to decide if a player can see commands or not automatically.
-
 After that, the command instantiates a number of sub-commands, passing itself as a parameter. These classes will use that parameter as the parent in their respective super() calls.
 
 = Conclusion
