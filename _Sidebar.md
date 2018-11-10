@@ -1,3 +1,5 @@
+[Homepage](https://github.com/BentoBoxWorld/bentobox/wiki)
+
 ###### Getting started
 - [Install BentoBox](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox)
 - [Configuration]
