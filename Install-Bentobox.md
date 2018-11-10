@@ -1,4 +1,4 @@
-:us: | [:fr:](https://github.com/BentoBoxWorld/bentobox/wiki/Installer-Bentobox) :de:
+:us: | [:fr:](https://github.com/BentoBoxWorld/bentobox/wiki/Installer-Bentobox)
 
 # Introduction
 
