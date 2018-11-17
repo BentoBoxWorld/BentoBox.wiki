@@ -30,7 +30,7 @@ Firstly, you need to download the Addons you want to add to your server. Officia
 
 Once you downloaded everything you need, you just have to put them all in the `plugins\BentoBox\addons` folder, boot up your server, so that config files and folders get created, and finally turn it off again in order to be able to edit everything without causing any harm to your server.
 
-Please note that addons may be sometimes be incompatible with the version of BentoBox you're using. Official addons will **always** be provided with a clear statement of which version they support. However, note that they often support newer versions without needing to be updated.
+Please note that addons may  sometimes be incompatible with the version of BentoBox you're using. Official addons will **always** be provided with a clear statement of which version they support. However, note that they often support newer versions without needing to be updated.
 
 # Conclusion
 
