@@ -3,12 +3,10 @@
 ###### Getting started
 - [Install BentoBox](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox)
 - [Configuration]
-- [List of directories]
-- [Features]
-  - [Commands]
-  - [Permissions]
-  - [Flags](https://github.com/BentoBoxWorld/bentobox/wiki/Flags)
-  - [Hooks]
+- [Commands]
+- [Permissions]
+- [Flags](https://github.com/BentoBoxWorld/bentobox/wiki/Flags)
+- [Hooks]
 - [Versioning](https://github.com/BentoBoxWorld/bentobox/wiki/Versioning)
 
 ###### Using BentoBox's API
@@ -20,6 +18,5 @@
   - [Databases](https://github.com/BentoBoxWorld/bentobox/wiki/Database)
   - [Flags]
 - [Creating a Game Mode Add-on](https://github.com/BentoBoxWorld/bentobox/wiki/Creating-a-Game-Mode)
-- [Regular API]
-  - [Events]
-  - [Javadoc]
+- [Events]
+- [Javadocs](https://ci.codemc.org/job/BentoBoxWorld/job/bentobox/javadoc/)
