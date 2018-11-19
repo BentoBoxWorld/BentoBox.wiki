@@ -2,6 +2,7 @@
 
 ###### Getting started
 - [Install BentoBox](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox)
+- [Recover/convert data from an external plugin](https://github.com/BentoBoxWorld/bentobox/wiki/Recover-data-from-an-external-plugin)
 - [Configuration]
 - [Commands]
 - [Permissions]
