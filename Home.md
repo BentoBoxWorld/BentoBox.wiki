@@ -6,4 +6,9 @@ Check to the right for pages in the Wiki.
 
 # Multilingual
 
-Some pages of the Wiki are translated in different languages. You can access to these versions by clicking on the "flags" that look like this: :us: :fr: :de:
+Some pages of this Wiki are available in the following languages:
+
+* :us:
+* :fr:
+* :es:
+ 
