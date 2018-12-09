@@ -8,7 +8,7 @@ Check to the right for pages in the Wiki.
 
 Some pages of this Wiki are available in the following languages:
 
-* :us:
-* :fr:
-* :es:
+* :us: English (United States)
+* :fr: Français (France)
+* :es: Español (España)
  
