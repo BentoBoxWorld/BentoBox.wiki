@@ -2,7 +2,7 @@
 
 ###### Getting started
 - [Install BentoBox](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox)
-- [Migration from an external plugin](https://github.com/BentoBoxWorld/bentobox/wiki/Recover-data-from-an-external-plugin)
+- [Migration from an external plugin](https://github.com/BentoBoxWorld/bentobox/wiki/Migration-from-an-external-plugin)
 - [Configuration]
 - [Commands]
 - [Permissions]
