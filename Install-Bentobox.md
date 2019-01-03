@@ -1,5 +1,9 @@
 :us: | [:fr:](https://github.com/BentoBoxWorld/bentobox/wiki/Installer-Bentobox) [:es:](https://github.com/BentoBoxWorld/bentobox/wiki/Instalar-BentoBox)
 
+# Video tutorial
+
+[![Video thumbnail](https://i.ytimg.com/vi/01MagYDuOCk/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCzVNO0ObSEMOOpYtUEtv4LjsMhBA)](https://www.youtube.com/watch?v=01MagYDuOCk)
+
 # Introduction
 
 BentoBox is a powerful yet specific plugin to install and run on your server. We at BentoBoxWorld have discussed lengthily the most user-friendly installation method that would fit the best the defining features of BentoBox.
