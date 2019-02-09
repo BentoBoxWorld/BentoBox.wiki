@@ -4,7 +4,7 @@
 - [Install BentoBox](https://github.com/BentoBoxWorld/bentobox/wiki/Install-Bentobox)
 - [Migration from an external plugin](https://github.com/BentoBoxWorld/bentobox/wiki/Migration-from-an-external-plugin)
 - [Configuration]
-- [Commands]
+- [Commands](https://github.com/BentoBoxWorld/BentoBox/wiki/Commands)
 - [Permissions]
 - [Flags](https://github.com/BentoBoxWorld/bentobox/wiki/Flags)
 - [Hooks]
