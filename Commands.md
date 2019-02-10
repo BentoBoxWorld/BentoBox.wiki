@@ -36,6 +36,19 @@
 | AdminTeamDisbandCommand       | disband    |                   | [prefix].admin.team          |            |       |
 | AdminTeamKickCommand          | kick       |                   | [prefix].admin.team          |            |       |
 | AdminTeamSetownerCommand      | setowner   |                   | [prefix].admin.team          |            |       |
+| IslandBanCommand              | ban        |                   | [prefix].island.ban          |            |       |
+| IslandBanlistCommand          | banlist    | banned;bans       | [prefix].island.ban          |            |       |
+| IslandCreateCommand           | create     | new               | [prefix].island.create       | Tastybento |       |
+| IslandGoCommand               | go         | home;h            | [prefix].island.home         | tastybento |       |
+| IslandInfoCommand             | info       | who               | [prefix].island.info         | Poslovitch |       |
+| IslandLanguageCommand         | language   | lang              | [prefix].island.language     | Poslovitch |       |
+| IslandResetCommand            | reset      | restart           | [prefix].island.create       | tastybento | 1.1   |
+| IslandResetnameCommand        | resetname  |                   | [prefix].island.name         | tastybento |       |
+| IslandSethomeCommand          | sethome    |                   | [prefix].island.sethome      |            |       |
+| IslandSetnameCommand          | setname    |                   | [prefix].island.name         | tastybento |       |
+| IslandSettingsCommand         | settings   | flags             | [prefix].island.settings     | Poslovitch |       |
+| IslandSpawnCommand            | spawn      |                   | [prefix].island.spawn        | Poslovitch | 1.1   |
+| IslandUnbanCommand            | unban      |                   | [prefix].island.ban          |            |       |
 | IslandTeamCommand             | team       |                   | [prefix].island.team         |            |       |
 | IslandTeamCoopCommand         | coop       |                   | [prefix].island.team.coop    | tastybento |       |
 | IslandTeamInviteAcceptCommand | accept     |                   | [prefix].island.team         | tastybento |       |
