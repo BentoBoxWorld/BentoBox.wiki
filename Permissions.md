@@ -1,4 +1,4 @@
-## <b>BentoBox</b> (plugin.yml)<br>
+# <b>BentoBox</b> (plugin.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -11,7 +11,7 @@
 <td align='left'>Allows access to <b>/bentobox</b> commands</td>
 </tr>
 </table>
-## <b>AcidIsland</b> (addon.yml)<br>
+# <b>AcidIsland</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -230,7 +230,7 @@
 <td align='left'>Resets all player languages and sets the default language</td>
 </tr>
 </table>
-<b>Biomes</b> (addon.yml)<br>
+# <b>Biomes</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -327,7 +327,7 @@
 <td align='left'>Player can use admin biomes settings command that allows to change addon settings</td>
 </tr>
 </table>
-## <b>BSkyBlock</b> (addon.yml)<br>
+# <b>BSkyBlock</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -545,7 +545,7 @@
 <td align='left'>Resets all player languages and sets the default language</td>
 </tr>
 </table>
-## <b>CaveBlock</b> (addon.yml)<br>
+# <b>CaveBlock</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -773,7 +773,7 @@
 <td align='left'>Allows player to walk over the heigh limit</td>
 </tr>
 </table>
-## <b>Challenges</b> (addon.yml)<br>
+# <b>Challenges</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -821,7 +821,8 @@
 <td align='left'>Access challenge admin commands</td>
 </tr>
 </table>
-## <b>InvSwitcher</b> (addon.yml)<br>
+# <b>InvSwitcher</b> (addon.yml)<br>
+<p>None</p>
 <!--
 <table align='center'>
 <tr>
@@ -836,7 +837,7 @@
 </tr>
 </table>
 -->
-## <b>Level</b> (addon.yml)<br>
+# <b>Level</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -894,7 +895,7 @@
 <td align='left'>Player can use admin top ten command</td>
 </tr>
 </table>
-## <b>Limits</b> (addon.yml)<br>
+# <b>Limits</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -932,7 +933,7 @@
 <td align='left'>Player can use admin limits command</td>
 </tr>
 </table>
-## <b>SkyGrid</b> (addon.yml)<br>
+# <b>SkyGrid</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -1135,7 +1136,7 @@
 <td align='left'>Resets all player languages and sets the default language</td>
 </tr>
 </table>
-## <b>WelcomeWarpSigns</b> (addon.yml)<br>
+# <b>WelcomeWarpSigns</b> (addon.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
