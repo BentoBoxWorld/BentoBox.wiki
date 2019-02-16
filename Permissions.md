@@ -1,4 +1,4 @@
-<b><font-face="Arial" color="blue">BentoBox</font></b> (plugin.yml)<br>
+<b><color="blue">BentoBox</color></b> (plugin.yml)<br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
