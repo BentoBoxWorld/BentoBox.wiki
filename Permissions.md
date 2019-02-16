@@ -837,7 +837,7 @@
 </tr>
 </table>
 -->
-<h2><b>Levels</b> (addon.yml)</h2)
+<h2><b>Levels</b> (addon.yml)</h2>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
