@@ -2,7 +2,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -15,7 +15,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -234,22 +234,22 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
 <td align='left'>bskyblock.biomes</td>
-<td align='left'>default</td>
+<td align='left'>true</td>
 <td align='left'>Player can use biomes command that opens GUI</td>
 </tr>
 <tr>
 <td align='left'>bskyblock.biomes.info</td>
-<td align='left'>default</td>
+<td align='left'>true</td>
 <td align='left'>Player can use biomes info command</td>
 </tr>
 <tr>
 <td align='left'>bskyblock.biomes.set</td>
-<td align='left'>default</td>
+<td align='left'>true</td>
 <td align='left'>Player can use biomes set command</td>
 </tr>
 <tr>
@@ -288,12 +288,12 @@
 <td align='left'>Player can use biomes command that opens GUI</td>
 </tr>
 <td align='left'>acidisland.biomes.info</td>
-<td align='left'>default</td>
+<td align='left'>true</td>
 <td align='left'>Player can use biomes info command</td>
 </tr>
 <tr>
 <td align='left'>acidisland.biomes.set</td>
-<td align='left'>default</td>
+<td align='left'>true</td>
 <td align='left'>Player can use biomes set command</td>
 </tr>
 <tr>
@@ -331,7 +331,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -549,7 +549,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -777,7 +777,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -827,7 +827,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -841,7 +841,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -899,7 +899,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -937,7 +937,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
@@ -1140,7 +1140,7 @@
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
-<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Default</b></td>
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
