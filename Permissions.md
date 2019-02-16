@@ -1,4 +1,4 @@
-## <b>BentoBox</b> (plugin.yml)<br>
+<h1><b>BentoBox</b> (plugin.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -11,7 +11,7 @@
 <td align='left'>Allow bentobox command usage</td>
 </tr>
 </table>
-## <b>AcidIsland</b> (addon.yml)<br>
+<h2><b>AcidIsland</b> (addon.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -230,7 +230,7 @@
 <td align='left'>Enables reset of player's island names</td>
 </tr>
 </table>
-## <b>Biomes</b> (addon.yml)<br>
+<h2><b>Biomes</b> (addon.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -327,7 +327,7 @@
 <td align='left'>Player can use biomes set command</td>
 </tr>
 </table>
-## <b>CaveBlock</b> (addon.yml)<br>
+<h2><b>CaveBlock</b> (addon.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -555,7 +555,7 @@
 <td align='left'>Enables reset of player's cave names</td>
 </tr>
 </table>
-## <b>Challenges</b> (addon.yml)<br>
+<h2><b>Challenges</b> (addon.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -603,7 +603,7 @@
 <td align='left'>Let the player use the '/skygrid challenges' command</td>
 </tr>
 </table>
-## <b>InvSwitcher</b> (addon.yml)<br>
+<h2><b>InvSwitcher</b> (addon.yml)</h2><br>
 <!--
 <table align='center'>
 <tr>
@@ -618,7 +618,7 @@
 </tr>
 </table>
 -->
-## <b>Level</b> (addon.yml)<br>
+<h2><b>Level</b> (addon.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -676,7 +676,7 @@
 <td align='left'>Player can use admin top ten command</td>
 </tr>
 </table>
-## <b>Limits</b> (addon.yml)<br>
+<h2><b>Limits</b> (addon.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -714,7 +714,7 @@
 <td align='left'>Player can use limits command</td>
 </tr>
 </table>
-## <b>SkyGrid</b> (addon.yml)<br>
+<h2><b>SkyGrid</b> (addon.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
@@ -917,7 +917,7 @@
 <td align='left'>Enables reset of player's area names</td>
 </tr>
 </table>
-## <b>WelcomeWarpSigns</b> (addon.yml)<br>
+<h2><b>WelcomeWarpSigns</b> (addon.yml)</h2><br>
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
