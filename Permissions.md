@@ -26,7 +26,7 @@
 <tr>
 <td align='left'>acidisland.mod.resethome</td>
 <td align='left'>op</td>
-<td align='left'>Allows setting or reseting of a player's home position</td>
+<td align='left'>Allows setting or resetting of a player's home position</td>
 </tr>
 <tr>
 <td align='left'>acidisland.mod.tp</td>
@@ -837,7 +837,7 @@
 </tr>
 </table>
 -->
-<h2><b>Level</b> (addon.yml)</h2)
+<h2><b>Levels</b> (addon.yml)</h2)
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
