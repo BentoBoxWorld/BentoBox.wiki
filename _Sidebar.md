@@ -5,7 +5,7 @@
 - [Migration from an external plugin](https://github.com/BentoBoxWorld/BentoBox/wiki/Migration-from-an-external-plugin)
 - [Configuration]
 - [Commands](https://github.com/BentoBoxWorld/BentoBox/wiki/Commands)
-- [Commands-Revised](https://github.com/BentoBoxWorld/BentoBox/wiki/Commands-Revised
+- [Commands-Revised](https://github.com/BentoBoxWorld/BentoBox/wiki/Commands-Revised)
 - [Permissions](https://github.com/BentoBoxWorld/BentoBox/wiki/Permissions)
 - [Flags](https://github.com/BentoBoxWorld/BentoBox/wiki/Flags)
 - [Hooks]
