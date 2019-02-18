@@ -11,13 +11,13 @@
 <td align='left' nowrap=nowrap>Allow bentobox command usage</td>
 </tr>
 </table>
-[<b>AcidIsland</b>](https://github.com/BentoBoxWorld/AcidIsland/wiki/Permissions)
-[<b>BSkyBlock</b>](https://github.com/BentoBoxWorld/BSkyBlock/wiki/Permissions)
-[<b>Biomes</b>](https://github.com/BentoBoxWorld/Biomes/wiki/Permissions)
-[<b>CaveBlock</b>](https://github.com/BentoBoxWorld/CaveBlock/wiki/Permissions)
-[<b>Challenges</b>](https://github.com/BentoBoxWorld/Challenges/wiki/Permissions)
-[<b>InvSwitcher</b>]
-[<b>Levels</b>](https://github.com/BentoBoxWorld/Level/wiki/Permissions)
-[<b>Limits</b>](https://github.com/BentoBoxWorld/addon-limits/wiki/Permissions)
-[<b>SkyGrid</b>](https://github.com/BentoBoxWorld/SkyGrid/wiki/Permissions)
-[<b>WelcomeWarpSigns</b>](https://github.com/BentoBoxWorld/addon-welcomewarpsigns/wiki/Permissions)
+[AcidIsland](https://github.com/BentoBoxWorld/AcidIsland/wiki/Permissions)
+[BSkyBlock(https://github.com/BentoBoxWorld/BSkyBlock/wiki/Permissions)
+[Biomes](https://github.com/BentoBoxWorld/Biomes/wiki/Permissions)
+[CaveBlock](https://github.com/BentoBoxWorld/CaveBlock/wiki/Permissions)
+[Challenges](https://github.com/BentoBoxWorld/Challenges/wiki/Permissions)
+[InvSwitcher]
+[Levels](https://github.com/BentoBoxWorld/Level/wiki/Permissions)
+[Limits](https://github.com/BentoBoxWorld/addon-limits/wiki/Permissions)
+[SkyGrid](https://github.com/BentoBoxWorld/SkyGrid/wiki/Permissions)
+[WelcomeWarpSigns](https://github.com/BentoBoxWorld/addon-welcomewarpsigns/wiki/Permissions)
