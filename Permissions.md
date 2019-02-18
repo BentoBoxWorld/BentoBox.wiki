@@ -11,13 +11,3 @@
 <td align='left' nowrap=nowrap>Allow bentobox command usage</td>
 </tr>
 </table>
-[AcidIsland](https://github.com/BentoBoxWorld/AcidIsland/wiki/Permissions)
-[BSkyBlock(https://github.com/BentoBoxWorld/BSkyBlock/wiki/Permissions)
-[Biomes](https://github.com/BentoBoxWorld/Biomes/wiki/Permissions)
-[CaveBlock](https://github.com/BentoBoxWorld/CaveBlock/wiki/Permissions)
-[Challenges](https://github.com/BentoBoxWorld/Challenges/wiki/Permissions)
-[InvSwitcher]
-[Levels](https://github.com/BentoBoxWorld/Level/wiki/Permissions)
-[Limits](https://github.com/BentoBoxWorld/addon-limits/wiki/Permissions)
-[SkyGrid](https://github.com/BentoBoxWorld/SkyGrid/wiki/Permissions)
-[WelcomeWarpSigns](https://github.com/BentoBoxWorld/addon-welcomewarpsigns/wiki/Permissions)
