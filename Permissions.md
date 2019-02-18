@@ -833,19 +833,14 @@
 <td align='left'><b>Description</b></td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap>bskyblock.intopten</td>
+<td align='left' nowrap=nowrap>acidisland.admin.level</td>
 <td align='left' nowrap=nowrap>true</td>
-<td align='left' nowrap=nowrap>Player is in the top ten</td>
+<td align='left' nowrap=nowrap>Player can use admin level command</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap>bskyblock.island.level</td>
+<td align='left' nowrap=nowrap>acidisland.admin.topten</td>
 <td align='left' nowrap=nowrap>true</td>
-<td align='left' nowrap=nowrap>Player can use <b>/bsbadmin level</b> command</td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap>bskyblock.island.top</td>
-<td align='left' nowrap=nowrap>true</td>
-<td align='left' nowrap=nowrap>Player can use <b>/bsbadmin top</b> top ten command</td>
+<td align='left' nowrap=nowrap>Player can use admin top ten command</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>bskyblock.admin.level</td>
@@ -873,14 +868,19 @@
 <td align='left' nowrap=nowrap>Player can use <b>/ai top</b> top ten command</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap>acidisland.admin.level</td>
+<td align='left' nowrap=nowrap>bskyblock.intopten</td>
 <td align='left' nowrap=nowrap>true</td>
-<td align='left' nowrap=nowrap>Player can use admin level command</td>
+<td align='left' nowrap=nowrap>Player is in the top ten</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap>acidisland.admin.topten</td>
+<td align='left' nowrap=nowrap>bskyblock.island.level</td>
 <td align='left' nowrap=nowrap>true</td>
-<td align='left' nowrap=nowrap>Player can use admin top ten command</td>
+<td align='left' nowrap=nowrap>Player can use <b>/bsbadmin level</b> command</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>bskyblock.island.top</td>
+<td align='left' nowrap=nowrap>true</td>
+<td align='left' nowrap=nowrap>Player can use <b>/bsbadmin top</b> top ten command</td>
 </tr>
 </table>
 <h2><b>Limits</b> (addon.yml)</h2>
