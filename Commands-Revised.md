@@ -6,23 +6,23 @@
 <td align='left'><b>Permission</b></td>
 </tr>
 <tr>
-<td align='left'><b>/bentobox</b></td>
-<td align='left'>displays all BentoBox Commands</td>
-<td align='left'>bentobox.admin</td>
+<td align='left' nowrap=nowrap><b>/bentobox</b></td>
+<td align='left' nowrap=nowrap>displays all BentoBox Commands</td>
+<td align='left' nowrap=nowrap>bentobox.admin</td>
 </tr>
 <tr>
-<td align='left'><b>/bentobox about</b></td>
-<td align='left'>display copyright and license info</td>
-<td align='left'>bentobox.admin</td>
+<td align='left' nowrap=nowrap><b>/bentobox about</b></td>
+<td align='left' nowrap=nowrap>display copyright and license info</td>
+<td align='left' nowrap=nowrap>bentobox.admin</td>
 </tr>
 <tr>
-<td align='left'><b>/bentobox reload</b></td>
-<td align='left'>reloads all locale files</td>
-<td align='left'>bentobox.admin</td>
+<td align='left' nowrap=nowrap><b>/bentobox reload</b></td>
+<td align='left' nowrap=nowrap>reloads all locale files</td>
+<td align='left' nowrap=nowrap>bentobox.admin</td>
 </tr>
 <tr>
-<td align='left'><b>/bentobox version</b></td>
-<td align='left'>display info</td>
-<td align='left'>bentobox.admin</td>
+<td align='left' nowrap=nowrap><b>/bentobox version</b></td>
+<td align='left' nowrap=nowrap>display info</td>
+<td align='left' nowrap=nowrap>bentobox.admin</td>
 </tr>
 </table>
