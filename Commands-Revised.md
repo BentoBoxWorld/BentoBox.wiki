@@ -17,12 +17,12 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/bentobox reload</b></td>
-<td align='left' nowrap=nowrap>reloads all locale files</td>
+<td align='left' nowrap=nowrap>reloads settings, addons (if supported) and locales</td>
 <td align='left' nowrap=nowrap>bentobox.admin</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/bentobox version</b></td>
-<td align='left' nowrap=nowrap>Display all installed plugins</td>
+<td align='left' nowrap=nowrap>display BentoBox and addons versions</td>
 <td align='left' nowrap=nowrap>bentobox.admin</td>
 </tr>
 </table>
