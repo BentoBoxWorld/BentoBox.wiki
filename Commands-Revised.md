@@ -22,7 +22,7 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/bentobox version</b></td>
-<td align='left' nowrap=nowrap>display info</td>
+<td align='left' nowrap=nowrap>Display all installed plugins</td>
 <td align='left' nowrap=nowrap>bentobox.admin</td>
 </tr>
 </table>
