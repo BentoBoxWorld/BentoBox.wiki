@@ -42,19 +42,19 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>AcidIsland GameMode</td>
-<td align='left' nowrap=nowrap>[Wiki Page](https://github.com/BentoBoxWorld/AcidIsland/wiki/Placeholders)</td>
+<td align='left' nowrap=nowrap>[[Wiki Page|https://github.com/BentoBoxWorld/AcidIsland/wiki/Placeholders]]</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>BSkyBlock GameMode</td>
-<td align='left' nowrap=nowrap>[Wiki Page](https://github.com/BentoBoxWorld/BSkyBlock/wiki/Placeholders)</td>
+<td align='left' nowrap=nowrap>[[Wiki Page|https://github.com/BentoBoxWorld/BSkyBlock/wiki/Placeholders]]</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>CaveBlock GameMode</td>
-<td align='left' nowrap=nowrap>[Wiki Page](https://github.com/BentoBoxWorld/CaveBlock/wiki/Placeholders)</td>
+<td align='left' nowrap=nowrap>[[Wiki Page|https://github.com/BentoBoxWorld/CaveBlock/wiki/Placeholders]]</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>SkyGrid GameMode</td>
-<td align='left' nowrap=nowrap>[Wiki Page](https://github.com/BentoBoxWorld/SkyGrid/wiki/Placeholders)</td>
+<td align='left' nowrap=nowrap>[[Wiki Page|https://github.com/BentoBoxWorld/SkyGrid/wiki/Placeholders]]</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>Biomes Addon</td>
@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>Level Addon</td>
-<td align='left' nowrap=nowrap>[Wiki Page](https://github.com/BentoBoxWorld/Level/wiki/Placeholders)</td>
+<td align='left' nowrap=nowrap>[[Wiki Page|https://github.com/BentoBoxWorld/Level/wiki/Placeholders]]</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>Limits Addon</td>
