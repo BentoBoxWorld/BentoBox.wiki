@@ -25,7 +25,7 @@
 - [Addons](https://github.com/BentoBoxWorld/BentoBox/wiki/Getting-started-with-Addons)
   - [addon.yml](https://github.com/BentoBoxWorld/BentoBox/wiki/How-to-fill-in-the-addon.yml-file)
   - [Commands]
-  - [Placeholders]
+  - [Placeholders](https://github.com/BentoBoxWorld/BentoBox/wiki/Placeholders)
   - [Localization]
   - [Databases](https://github.com/BentoBoxWorld/BentoBox/wiki/Database)
   - [Flags]
