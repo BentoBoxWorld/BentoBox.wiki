@@ -32,6 +32,7 @@ As of 1.5.0, changes were made (and some placeholders added) to ensure a more fl
 | %[gamemode]_island_center_z%         | Z coordinate of the island's center              | 1.5.0   |
 | %[gamemode]_has_island%              | Whether the player has an island or not          | 1.5.0   |
 | %[gamemode]_resets%                  | Number of times the player has reset his island  | 1.5.0   |
+| %[gamemode]_resets_left%             | Number of times the player can reset his island  | 1.5.0   |
 
 ## Addons placeholders
 <table align='center'>
