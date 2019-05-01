@@ -1,3 +1,7 @@
+THIS PAGE IS CURRENTLY UNDER REWORK.
+
+***
+
 # Schems - BSkyBlock's built in proprietary schematics
 Schems are a simple a quick way to make your own custom starter islands inside the game.
 
