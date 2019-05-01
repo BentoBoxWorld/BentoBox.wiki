@@ -11,6 +11,7 @@
   - [Biomes](https://github.com/BentoBoxWorld/Biomes/wiki/Permissions), [Challenges](https://github.com/BentoBoxWorld/Challenges/wiki/Permissions), [Level](https://github.com/BentoBoxWorld/Level/wiki/Permissions), [Limits](https://github.com/BentoBoxWorld/addon-limits/wiki/Permissions), [WelcomeWarpSigns](https://github.com/BentoBoxWorld/addon-welcomewarpsigns/wiki/Permissions)
 - [Flags](https://github.com/BentoBoxWorld/BentoBox/wiki/Flags)
 - [Placeholders](https://github.com/BentoBoxWorld/BentoBox/wiki/Placeholders)
+- [Blueprints](https://github.com/BentoBoxWorld/BentoBox/wiki/Blueprints)
 
 ###### Using BentoBox's API
 - [Addons](https://github.com/BentoBoxWorld/BentoBox/wiki/Getting-started-with-Addons)
