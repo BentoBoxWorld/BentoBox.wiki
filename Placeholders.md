@@ -1,4 +1,12 @@
-In order to use the placeholders below, you must install **PlaceholderAPI** on your server first!
+Placeholders allows you to display data from any of BentoBox's addons and gamemodes on other plugins!
+
+## Enable the placeholders
+
+
+
+### EssentialsChat
+
+If you're using **EssentialsChat** and **PlaceholderAPI**, you **must** install [**ChatInjector**](https://www.spigotmc.org/resources/chatinjector.38327/) in order for placeholders to show up in the chat. Although ASkyBlock was supporting this natively, it was at the cost of a support burden for us developers (it was unstable). That's why we decided not to port this feature into BentoBox.
 
 ## Default placeholders for gamemode addons
 Each GameMode addon has some default placeholders that get automatically registered to them as of [BentoBox 1.4.0](https://github.com/BentoBoxWorld/BentoBox/releases/tag/1.4.0).
