@@ -14,6 +14,7 @@
 - [Blueprints](https://github.com/BentoBoxWorld/BentoBox/wiki/Blueprints)
 
 ###### Using BentoBox's API
+- [Maven Repos](https://github.com/BentoBoxWorld/BentoBox/wiki/Maven-Repos)
 - [Addons](https://github.com/BentoBoxWorld/BentoBox/wiki/Getting-started-with-Addons)
   - [addon.yml](https://github.com/BentoBoxWorld/BentoBox/wiki/How-to-fill-in-the-addon.yml-file)
   - [Databases](https://github.com/BentoBoxWorld/BentoBox/wiki/Database)
