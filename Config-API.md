@@ -119,15 +119,15 @@ public class Settings implements ConfigObject {
 
 ### Loading and Saving
 
-To load a config do this:
+To load a config with the Addon class, do this:
 
 `Settings settings = new Config<>(this, Settings.class).loadConfigObject();`
 
-To save a config you do this:
+To save a config in the Addon class, do this:
 
 ```
 Settings settings = new Settings();
-new Config<>(getPlugin(), Settings.class).saveConfigObject(settings);
+new Config<>(this, Settings.class).saveConfigObject(settings);
 ```
 
 It is good practice for an addon to load the settings, then save them immediately. This will keep the config file up to date with the latest options and comments. But if you load first, how is the very first config file saved???
@@ -139,5 +139,5 @@ Set up a default config.yml file in your addon jar. Then save it to the file sys
 2. Load config using Config API to obtain the admins settings
 3. Save config using Config API to update config.yml with the latest setting options and comments
 
-That's it!
+That's it! Please read the JavaDocs for more information on this API.
 
