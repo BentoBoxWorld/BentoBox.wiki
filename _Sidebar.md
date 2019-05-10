@@ -2,7 +2,7 @@
 
 ###### Getting started
 - [Install BentoBox](https://github.com/BentoBoxWorld/BentoBox/wiki/Install-Bentobox)
-- [Migration from ASkyBlock or other plugins](https://github.com/BentoBoxWorld/BentoBox/wiki/Migration-from-an-external-plugin)
+- [Migration from ASkyBlock or other plugins](https://github.com/BentoBoxWorld/BentoBox/wiki/Migration-from-ASkyBlock-or-other-plugins)
 
 ###### About BentoBox
 - [Commands](https://github.com/BentoBoxWorld/BentoBox/wiki/BentoBox-Commands)
