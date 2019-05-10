@@ -12,7 +12,7 @@ If you do not want to use this API, you can use the standard Bukkit API methods 
 
 Let's say we want to make a config file for our new plugin. Perhaps it will look like this:
 
-```
+```yaml
 # This is my config.yml file
 # It is for my addon
 
@@ -26,27 +26,25 @@ world:
 ### ConfigObject
 To use the config API, we create a new class that implements `ConfigObject`:
 
-```
+```java
 public class Settings implements ConfigObject {
-    ....
-    ....
+
 }
 ```
 
 We now must specify where this config object will be saved. The location is relative to the addon's data folder.
 
-```
+```java
 @StoreAt(filename="config.yml") // Explicitly call out what name this should have.
 public class Settings implements ConfigObject {
-    ....
-    ....
+
 }
 ```
 
 ### @ConfigEntry
 Next, we must add the data fields we want in the config. To do that, we use the `@ConfigEntry` annotation:
 
-```
+```java
 @StoreAt(filename="config.yml") // Explicitly call out what name this should have.
 public class Settings implements ConfigObject {
     @ConfigEntry(path = "world.name")
@@ -62,7 +60,7 @@ Note how the fields have a default value assigned to them.
 ### Getters and Setters
 Next, we must add getters and setters to access these fields. The names of the getters and setters and parameter names must meet the [JavaBeans Naming Conventions](https://www.oreilly.com/library/view/javaserver-pages-3rd/0596005636/ch20s01s01.html):
 
-```
+```java
 @StoreAt(filename="config.yml") // Explicitly call out what name this should have.
 public class Settings implements ConfigObject {
     @ConfigEntry(path = "world.name")
@@ -86,10 +84,10 @@ public class Settings implements ConfigObject {
 }
 ```
 
-### @ConfigComment
+### `@ConfigComment`
 Next, we can add comments using the `ConfigComment` annotation:
 
-```
+```java
 @StoreAt(filename="config.yml") // Explicitly call out what name this should have.
 @ConfigComment("This is my config.yml file") // Note that the comment will automatically
 @ConfigComment("It is for my addon") // be proceeded with a # and space
@@ -121,11 +119,13 @@ public class Settings implements ConfigObject {
 
 To load a config with the Addon class, do this:
 
-`Settings settings = new Config<>(this, Settings.class).loadConfigObject();`
+```java
+Settings settings = new Config<>(this, Settings.class).loadConfigObject();
+```
 
 To save a config in the Addon class, do this:
 
-```
+```java
 Settings settings = new Settings();
 new Config<>(this, Settings.class).saveConfigObject(settings);
 ```
@@ -140,4 +140,3 @@ Set up a default config.yml file in your addon jar. Then save it to the file sys
 3. Save config using Config API to update config.yml with the latest setting options and comments
 
 That's it! Please read the JavaDocs for more information on this API.
-
