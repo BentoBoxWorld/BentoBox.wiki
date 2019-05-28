@@ -66,7 +66,7 @@ Bundles do not have to have Nether or End World blueprints, but if they do not, 
 Blueprints can have two special signs in them to help you place where a player will spawn and to give them a welcome message.
 
 ### Spawn Here Sign
-Place a sign with the first line as [spawn-here] where you want the player to spawn. They will appear in this position and the sign will not be pasted. This applies to all world islands, so you can specify where players will appear in the Nether when they go through a portal, for example.
+Place a sign with the first line as [spawn_here] where you want the player to spawn. They will appear in this position and the sign will not be pasted. This applies to all world islands, so you can specify where players will appear in the Nether when they go through a portal, for example.
 
 ### Welcome Sign
 The welcome sign provides a friendly way to give players a hint about the game and what to do, or not do! Place a sign with [start] on the first line. The sign's text will be replaced by the sign text in the GameModeAddon's locale file.
