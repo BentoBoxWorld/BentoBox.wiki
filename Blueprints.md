@@ -1,12 +1,12 @@
 # Blueprints
-Blueprints are a simple a quick way to make your own custom starter islands inside the game.
+**Blueprints** are a simple a quick way to make your own custom starter islands inside the game.
 
-Blueprints are like WorldGuard schematics but **not** compatible. Blueprints are optimized for BentoBox addons and do not require any other plugin or library to use.
+Blueprints are *like* WorldEdit schematics but are **not** compatible. Blueprints are optimized for BentoBox addons and do not require any other plugin or library to use.
 
-Blueprints are managed with the Blueprint Manager and can be bundled together into a Blueprint Bundle to contain a set of up to 3 islands (normal world, nether and end world). Blueprint Bundles can have their own icon, description and can contain other settings, like requiring a permission to use.
+Blueprints are managed with the **Blueprint Manager** and can be bundled together into a **Blueprint Bundle** to contain a set of up to 3 islands (normal world, nether and end world). Blueprint Bundles can have their own icon, description and can contain other settings, like requiring permission to use.
 
-## Async
-All Blueprint copying and pasting is done async and should never lag the server no matter how large the Blueprint. It can take a number of seconds to paste very large Blueprints. You can set how many blocks will be copied or pasted by editing the paste speed in BentoBox's config.yml. The default should be acceptable for most systems. If you run timings, you may see the pasting process taking a long time, but it is just doing about 1000 blocks per tick and should not be lagging your system.
+## Asynchronous
+All Blueprint copying and pasting is done async and should __never__ lag the server no matter how large the Blueprint. It can take a number of seconds to paste very large Blueprints. You can set how many blocks will be copied or pasted by editing the paste speed in BentoBox's config.yml. The default should be acceptable for most systems. If you run timings, you may see the pasting process taking a long time, but it is just doing about 1000 blocks per tick and should not be lagging your system.
 
 ## Operation
 The basic flow for making a custom island:
@@ -22,7 +22,7 @@ The commands are almost the same as WorldGuard schematic commands. You must be O
 * /bsb bp pos1 - set one corner of the bounding box to the position of your player
 * /bsb bp pos2 - set the other corner
 * /bsb bp copy - copy the blocks and entities inside the box to the clipboard
-* /bsb bp copy air - copy the blocks, entities and air inside the box to the clipboard. This is important if you plan to paste the island into water (AcidIsland) or rock (CaveBlock).
+* /bsb bp copy air - copy the blocks, entities, and air inside the box to the clipboard. This is important if you plan to paste the island into water (AcidIsland) or rock (CaveBlock).
 * /bsb bp paste - paste the clipboard to your location
 * /bsb bp save <name> - saves the clipboard to a file (appends a .schem suffix)
 * /bsb bp load <name> - load a blueprint file (do not append the .schem suffix)
@@ -31,7 +31,7 @@ The commands are almost the same as WorldGuard schematic commands. You must be O
 For AcidIsland, use /acid instead of /bsb.
 
 ## Blueprint Manager GUI
-The Blueprint Manager GUI enables you to create, edit and configure the island sets that players can select when they start a new island or reset. The sets of islands (normal world, nether world and end world) are called "bundles". There is a default bundle that can be customized, but not deleted. 
+The Blueprint Manager GUI enables you to create, edit and configure the island sets that players can select when they start a new island or reset. The sets of islands (normal world, nether world, and end world) are called "bundles". There is a default bundle that can be customized, but not deleted. 
 
 To create a new bundle, click on the green banner in the bottom left corner of the GUI. Text entry is done via the chat interface. Enter a name for the new bundle. You can change it later.
 
