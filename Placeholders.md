@@ -2,7 +2,9 @@ Placeholders allow you to display data from any of BentoBox's addons and gamemod
 
 ## Enable the placeholders
 
+### Download the placeholder api you need
 
+As of 1.5.0, BentoBox supports both [**PlaceholderAPI**](https://www.spigotmc.org/resources/placeholderapi.6245/) and [**MVdWPlaceholderAPI**](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/).
 
 ### EssentialsChat
 
