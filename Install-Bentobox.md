@@ -16,7 +16,7 @@ Let's get started!
 
 # Download BentoBox
 
-You can download BentoBox **for free** on different websites. Official releases can be found on the plugin's Spigot page or in the [GitHub `Releases` tab](https://github.com/BentoBoxWorld/bentobox/releases), whereas **untested** development builds can be downloaded from [Jenkins](https://ci.codemc.org/job/BentoBoxWorld/job/bentobox/).
+You can download BentoBox **for free** on different websites. Official releases can be found on the plugin's Spigot page or in the [GitHub `Releases` tab](https://github.com/BentoBoxWorld/bentobox/releases), whereas **untested** development builds can be downloaded from [Jenkins](https://ci.codemc.org/job/BentoBoxWorld/job/BentoBox/).
 
 # Setup BentoBox
 
