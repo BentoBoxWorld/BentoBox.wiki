@@ -1,5 +1,8 @@
-<h1><b>BentoBox</b> (plugin.yml)</h2><br>
-<table align='center'>
+Permissions listed here are only part of BentoBox. Addons often register their own permissions, which you can find on their respective Wiki pages.
+
+# BentoBox permissions
+
+<table>
 <tr>
 <td align='left'><b>Permission</b></td>
 <td align='left'><b>Enable For</b></td>
