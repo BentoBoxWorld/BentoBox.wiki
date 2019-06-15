@@ -4,7 +4,7 @@ Permissions listed here are only part of BentoBox. Addons often register their o
 
 | Permission             | Parent permission | Default value | Description                            |
 |------------------------|-------------------|---------------|----------------------------------------|
-| bentobox.admin         |                   | op            | Allows most of bentobox commands usage |
+| bentobox.admin         |                   | op            | Allows most of BentoBox commands usage |
 | bentobox.admin.catalog | bentobox.admin    | op            | Allows to use /bentobox catalog        |
 | bentobox.admin.locale  | bentobox.admin    | op            | Allows to use /bentobox locale         |
 | bentobox.admin.manage  | bentobox.admin    | op            | Allows to use /bentobox manage         |
