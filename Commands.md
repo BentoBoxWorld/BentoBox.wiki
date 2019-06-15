@@ -1,6 +1,6 @@
 BentoBox implements a few commands to help you manage your whole BentoBox installation.
 
-**Available commands**
+**Available commands (as of 1.5.2)**
 
 | Command                             | Permission             | Description                                           |
 |-------------------------------------|------------------------|-------------------------------------------------------|
