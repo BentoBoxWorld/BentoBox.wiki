@@ -9,7 +9,7 @@
 - [Permissions](https://github.com/BentoBoxWorld/BentoBox/wiki/Permissions)
   - [AcidIsland](https://github.com/BentoBoxWorld/AcidIsland/wiki/Permissions), [BSkyBlock](https://github.com/BentoBoxWorld/BSkyBlock/wiki/Permissions),  [CaveBlock](https://github.com/BentoBoxWorld/CaveBlock/wiki/Permissions), [SkyGrid](https://github.com/BentoBoxWorld/SkyGrid/wiki/Permissions)
   - [Biomes](https://github.com/BentoBoxWorld/Biomes/wiki/Permissions), [Challenges](https://github.com/BentoBoxWorld/Challenges/wiki/Permissions), [Level](https://github.com/BentoBoxWorld/Level/wiki/Permissions), [Limits](https://github.com/BentoBoxWorld/addon-limits/wiki/Permissions), [WelcomeWarpSigns](https://github.com/BentoBoxWorld/addon-welcomewarpsigns/wiki/Permissions)
-- [Flags](https://github.com/BentoBoxWorld/BentoBox/wiki/Flags)
+- [Island Protection & Flags](https://github.com/BentoBoxWorld/BentoBox/wiki/Island-Protection-&-Flags)
 - [Placeholders](https://github.com/BentoBoxWorld/BentoBox/wiki/Placeholders)
 - [Blueprints](https://github.com/BentoBoxWorld/BentoBox/wiki/Blueprints)
 
