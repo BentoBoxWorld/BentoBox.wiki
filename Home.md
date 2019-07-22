@@ -4,6 +4,11 @@ BentoBox is a platform plugin for island-style games like AcidIsland or BSkyBloc
 
 Check to the right for pages in the Wiki.
 
+# FAQ
+
+* How do I make my own custom island?
+Have a look at this video here: https://youtu.be/4gvaG89uxAs
+
 # Multilingual
 
 Some pages of this Wiki are available in the following languages:
