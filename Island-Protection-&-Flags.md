@@ -5,7 +5,7 @@ Islands are protected via a set of flags that determine who can do what on an is
 * Island settings flags
 * World settings flags
 
-For admins, these flags can also be set in config.yml files for the addon. Admins can also restrict, via permissions, whether players can edit or change flags in the settings GUI.
+For admins, these flags can also be set in config.yml files for the addon. Admins can also restrict, via permissions, whether players can edit or change flags in the settings GUI and admins can hide flags from view.
 
 ## Protection Flags
 Protection flags can be set by rank. The GUI enables players to cycle through the various ranks so that flags can be allowed or denied according to rank. By default, most ranks are only available to island members, but some like access to gates are initially allowed for visitors too. Admins can set the default settings for islands in the addon config.yml file.
