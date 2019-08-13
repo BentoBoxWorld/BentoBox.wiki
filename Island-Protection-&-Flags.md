@@ -12,7 +12,7 @@ Protection flags can be set by rank. The GUI enables players to cycle through th
 
 There are a lot of protection flags and they are growing in number, but here is a short set as an example:
 
-```
+```yaml
   # The value is the minimum island rank required allowed to do the action
   # Ranks are: Visitor = 0, Member = 900, Owner = 1000
   default-island-flags:
@@ -53,7 +53,7 @@ The config file enables admins to set the following:
 ## Default settings for outside an island
 To set the default protection flag settings that will apply when outside an island, place them in the world flags section. For example, if you wish to allow item pickup outside an island by default, you can do the following:
 
-```
+```yaml
   # World flags. These are boolean settings for various flags for this world
   flags:
     ITEM_PICKUP: true
