@@ -16,6 +16,10 @@ The basic flow for making a custom island:
 3. Save the contents. If you just want to overwrite the default islands, save as "island", "nether-island" or "end-island" - you will be asked to confirm the overwriting.
 4. Open up the Blueprint Manager, e.g., /bsb blueprint to make a new Bundle, set icons, group Blueprints, etc.
 
+### Video
+*Click on the thumbnail!*
+[![thumbnail](https://user-images.githubusercontent.com/20014332/62939503-be4c5980-bdd1-11e9-8814-2253845cecd0.png)](https://youtu.be/4gvaG89uxAs)
+
 ## Commands
 The commands are almost the same as WorldGuard schematic commands. You must be Op or an admin with permissions to use blueprints. Use the admin command and **blueprint** or its alias **bp**:
 
