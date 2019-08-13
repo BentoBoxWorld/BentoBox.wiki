@@ -1,6 +1,6 @@
 Permissions listed here are only part of BentoBox. Addons often register their own permissions, which you can find on their respective Wiki pages.
 
-**BentoBox permissions (as of 1.5.2)**
+**BentoBox permissions (as of 1.6.0)**
 
 | Permission             | Parent permission | Default value | Description                            |
 |------------------------|-------------------|---------------|----------------------------------------|
