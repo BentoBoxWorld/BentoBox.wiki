@@ -3,6 +3,7 @@
 ###### Getting started
 - [Install BentoBox](https://github.com/BentoBoxWorld/BentoBox/wiki/Install-Bentobox)
 - [Migration from ASkyBlock or other plugins](https://github.com/BentoBoxWorld/BentoBox/wiki/Migration-from-ASkyBlock-or-other-plugins)
+- [Set a BentoBox world as the server default world](https://github.com/BentoBoxWorld/BentoBox/wiki/Set-a-BentoBox-world-as-the-server-default-world)
 
 ###### About BentoBox
 - [Commands](https://github.com/BentoBoxWorld/BentoBox/wiki/Commands)
