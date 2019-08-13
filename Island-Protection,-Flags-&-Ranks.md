@@ -5,7 +5,7 @@ Player (and even Environment, such as entities, pistons...) interactions with is
 
 The **Settings Panel** is the GUI in which the island owner is able to edit how the Flags are configured for his island. Other players, including island members, are only able to view them.
 
-This GUI can be opened using the following command: `/[player_command] settings`.
+This GUI can be opened using the following command: `/[player_command] settings` (which requires the following permission: `[gamemode].island.settings`).
 
 ![Default view of the Settings Panel](https://user-images.githubusercontent.com/20014332/62971374-f2e00580-be11-11e9-8011-4d3515111390.png)
 
