@@ -34,7 +34,20 @@ There are a lot of protection flags and they are growing in number, but here is 
     FROST_WALKER: 1000
 ```
 
-Admins can hide settings in the GUI by using the settings GUI and shift-left-clicking the icon. That will apply a "curse of vanishing" to the icon and it will not show to players. Do the same to make it visible again.
+## Hide flags
+As of [1.4.0](https://github.com/BentoBoxWorld/BentoBox/releases/tag/1.4.0), admins can hide settings in the GUI by using the settings GUI and shift-left-clicking the icon. That will apply a "curse of vanishing" to the icon and it will not show to players. Do the same to make it visible again.
+
+![Default flags](https://user-images.githubusercontent.com/20014332/62943390-a4634480-bdda-11e9-962f-ad0b33958411.png)
+
+*Player's view of all the basic Flags being allowed to be displayed.*
+
+![Curse of Vanishing](https://user-images.githubusercontent.com/20014332/62943316-77169680-bdda-11e9-8c23-da152f1d8614.png)
+
+*The "Curse of Vanishing" being applied to one of the Flag.*
+
+![A bunch of hidden flags](https://user-images.githubusercontent.com/20014332/62943489-e1c7d200-bdda-11e9-97f0-06bbcb98099f.png)
+
+*Player's view of the basic Flags, with some of them being hidden.*
 
 ## Island settings
 Island settings are settings or protections that toggle allowed or disallowed and do not operate on ranks. An example is PVP because it can be turned on or off. Some settings have a cool down, like PVP, so that players cannot abuse them. 
