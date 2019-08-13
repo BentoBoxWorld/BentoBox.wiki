@@ -11,7 +11,7 @@ In this step-by-step example/tutorial, we're considering you're doing this for `
 
 ![worlds to delete](https://user-images.githubusercontent.com/20014332/62977233-bebf1180-be1e-11e9-9ec8-ddcfd3352b13.png)
 
-*Highlighted folders are those of the default worlds. They must be deleted.*
+*Highlighted folders are those of the default world. They must be deleted.*
 
 ## server.properties
 
