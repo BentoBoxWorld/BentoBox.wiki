@@ -12,6 +12,7 @@
   - [Biomes](https://github.com/BentoBoxWorld/Biomes/wiki/Permissions), [Challenges](https://github.com/BentoBoxWorld/Challenges/wiki/Permissions), [Level](https://github.com/BentoBoxWorld/Level/wiki/Permissions), [Limits](https://github.com/BentoBoxWorld/addon-limits/wiki/Permissions), [WelcomeWarpSigns](https://github.com/BentoBoxWorld/addon-welcomewarpsigns/wiki/Permissions)
 - [Island Protection, Flags & Ranks](https://github.com/BentoBoxWorld/BentoBox/wiki/Island-Protection,-Flags-&-Ranks)
   - [Flags](https://github.com/BentoBoxWorld/BentoBox/wiki/Flags)
+  - [Ranks](https://github.com/BentoBoxWorld/BentoBox/wiki/Island-Protection,-Flags-&-Ranks#ranks)
 - [Placeholders](https://github.com/BentoBoxWorld/BentoBox/wiki/Placeholders)
 - [Blueprints](https://github.com/BentoBoxWorld/BentoBox/wiki/Blueprints)
 
