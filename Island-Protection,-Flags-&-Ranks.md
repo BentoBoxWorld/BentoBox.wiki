@@ -1,6 +1,8 @@
 ## Introduction
 Player (and even Environment, such as entities, pistons...) interactions with islands are ruled by a set of **Flags** that **determine *who* or *what* can do what on an island**. These Flags are mostly handled and provided by BentoBox, yet addons (e.g. [Greenhouses](https://github.com/BentoBoxWorld/Greenhouses)) can add their own.
 
+See a list of flags [here](https://github.com/BentoBoxWorld/BentoBox/wiki/Flags)
+
 ## Settings Panel
 
 The **Settings Panel** is the GUI in which the island owner is able to edit how the Flags are configured for his island. Other players, including island members, are only able to view them.
@@ -10,6 +12,8 @@ This GUI can be opened using the following command: `/[player_command] settings`
 ![Default view of the Settings Panel](https://user-images.githubusercontent.com/20014332/62971374-f2e00580-be11-11e9-8011-4d3515111390.png)
 
 *Default view of the Settings Panel.*
+
+Admins can change the settings of a player's island by using the admin settings command: `/[admin_command] settings <player_name>`
 
 ### Protection Tab
 
@@ -26,6 +30,8 @@ By default, most of the Protection Flags are set to allow only island members (o
 ![Example of a Protection Flag which is, by default, allowing visitors to do the interaction.](https://user-images.githubusercontent.com/20014332/62974359-553c0480-be18-11e9-8679-0033fd8bf8bd.png)
 
 *Example of a Protection Flag which is, by default, allowing visitors to do the interaction.*
+
+Admins can set how protections will work outside of island boundaries by using the admin settings command: `/[admin_command] settings`
 
 ### Settings Tab
 
