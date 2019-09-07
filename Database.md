@@ -133,24 +133,13 @@ This will release the connection object's database and any JDBC resources immedi
 
 # Object type support
 
-For MySQL and Mongo, the database uses GSON to serialize the object. This handles most generic object types, but the following Bukkit classes are specifically supported:
+*YAML database is no longer supported!*
+The database uses GSON to serialize the object. This handles most generic object types and all Bukkit classes that implement the [ConfigurationSerializable](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/configuration/serialization/ConfigurationSerializable.html) interface, for example:
 
 * World
 * Location
+* Vector (Bukkit's Vector)
 * PotionEffectType
+* etc.
 
-The following BSkyBlock-specific class is supported:
-
-* Flag
-
-The following collections are supported with single level arguments:
-
-* Map
-* List
-* Set
-
-Two dimensional (or more) collections are not well supported natively and so may not work. For example:
-
-`Map<String, Map<Integer, List<World>>> complexCollection;`
-
-If you use these type of field, you will need to write your own serializer and deserializer. See the Database Adapter page for how to create these. 
+If you implement an object that must be serialized and stored in the database then it should implement Bukkit's [ConfigurationSerializable](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/configuration/serialization/ConfigurationSerializable.html) interface. 
