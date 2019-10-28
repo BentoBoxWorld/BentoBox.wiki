@@ -6,6 +6,9 @@ Check to the right for pages in the Wiki.
 
 # FAQ
 
+* How do I install BentoBox, BSkyBlock and all those other addon things?
+[Click here!](https://github.com/BentoBoxWorld/BentoBox/wiki/Install-Bentobox)
+
 * How do I make my own custom island?
 Have a look at this video here: https://youtu.be/4gvaG89uxAs
 
