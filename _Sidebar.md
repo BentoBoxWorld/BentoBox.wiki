@@ -23,4 +23,4 @@
   - [Databases](https://github.com/BentoBoxWorld/BentoBox/wiki/Database)
 - [Creating a Game Mode Add-on](https://github.com/BentoBoxWorld/BentoBox/wiki/Creating-a-Game-Mode)
 - [Built-in Commands](https://github.com/BentoBoxWorld/BentoBox/wiki/Built-in-Commands)
-- [Javadocs](https://ci.codemc.org/job/BentoBoxWorld/job/BentoBox/javadoc/)
+- [Javadocs](https://ci.codemc.io/job/BentoBoxWorld/job/BentoBox/ws/target/apidocs/index.html)
