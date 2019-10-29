@@ -17,10 +17,11 @@
 - [Blueprints](https://github.com/BentoBoxWorld/BentoBox/wiki/Blueprints)
 
 ###### Using BentoBox's API
+- [Introduction to the API](https://github.com/BentoBoxWorld/BentoBox/wiki/Developer-Documentation)
 - [Addons](https://github.com/BentoBoxWorld/BentoBox/wiki/Getting-started-with-Addons)
   - [addon.yml](https://github.com/BentoBoxWorld/BentoBox/wiki/How-to-fill-in-the-addon.yml-file)
   - [Config API](https://github.com/BentoBoxWorld/BentoBox/wiki/Config-API)
   - [Databases](https://github.com/BentoBoxWorld/BentoBox/wiki/Database)
 - [Creating a Game Mode Add-on](https://github.com/BentoBoxWorld/BentoBox/wiki/Creating-a-Game-Mode)
 - [Built-in Commands](https://github.com/BentoBoxWorld/BentoBox/wiki/Built-in-Commands)
-- [Javadocs](https://ci.codemc.io/job/BentoBoxWorld/job/BentoBox/ws/target/apidocs/index.html)
+- [Javadocs](https://bentoboxworld.github.io/BentoBox)
