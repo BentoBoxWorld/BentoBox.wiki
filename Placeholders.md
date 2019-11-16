@@ -1,12 +1,12 @@
 Placeholders allow you to display data from any BentoBox's addons or gamemodes in other plugins. And the opposite is true as well!
 
-## How to use the placeholders?
+## How to use placeholders?
 
 ### Download the placeholder API you need.
 
 As of 1.5.0, BentoBox supports both [**PlaceholderAPI**](https://www.spigotmc.org/resources/placeholderapi.6245/) and [**MVdWPlaceholderAPI**](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/).
 
-We **highly recommend that you use PlaceholderAPI**. In facts, MVdWPlaceholderAPI provides us with way less flexibility with our placeholders than PlaceholderAPI does. As such, we may provide **limited support** for issues related to MVdWPlaceholderAPI.
+We **highly recommend that you use PlaceholderAPI**. In fact, MVdWPlaceholderAPI provides us with way less flexibility with our placeholders than PlaceholderAPI does. As such, we may provide **limited support** for issues related to MVdWPlaceholderAPI.
 
 ### Launch the server and you're ready to go!
 
