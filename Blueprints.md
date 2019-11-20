@@ -53,7 +53,7 @@ To add a description to the bundle right click on the bundle icon and enter a de
 
 To change a bundle's icon, click on an item in your inventory and it will replace the bundle's icon. To change a blueprint's icon, select the blueprint and then click on the inventory item.
 
-To limit a bundle to players with the right permission, click the picture item to toggle whether permission is required or not. The icon will show what permission is required in its text (it is based on the name of the bundle).
+To limit a bundle to players with the right permission, click the picture item to toggle whether permission is required or not. The icon will show what permission is required in its text (it is based on the name of the bundle). The permission is `GameModeAddonName.island.create.uniqueId` of blueprint bundle. e.g. `bskyblock.island.create.vip`.
 
 To delete a bundle, right click on the TNT.
 
