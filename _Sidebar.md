@@ -18,6 +18,7 @@
 
 ###### Using BentoBox's API
 - [Introduction to the API](https://github.com/BentoBoxWorld/BentoBox/wiki/Developer-Documentation)
+- [How to get data from Addons to Plugins](https://github.com/BentoBoxWorld/BentoBox/wiki/Request-Handler-API---How-plugins-can-get-data-from-addons)
 - [Addons](https://github.com/BentoBoxWorld/BentoBox/wiki/Getting-started-with-Addons)
   - [addon.yml](https://github.com/BentoBoxWorld/BentoBox/wiki/How-to-fill-in-the-addon.yml-file)
   - [Config API](https://github.com/BentoBoxWorld/BentoBox/wiki/Config-API)
