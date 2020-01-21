@@ -23,6 +23,9 @@ The paste speed may be too much for your machine. Try lowering it. Look in the B
 ```
 And change it to 8 or something.
 
+* What version of MySQL is required?
+Version 5.7 or later because we use the JSON features.
+
 # Multilingual
 
 Some pages of this Wiki are available in the following languages:
