@@ -81,3 +81,4 @@ Gamemodes and Addons can also bring their own placeholders. We highly recommend 
   * [SkyGrid](https://github.com/BentoBoxWorld/SkyGrid/wiki/Placeholders)
 * Addons
   * [Level](https://github.com/BentoBoxWorld/Level/wiki/Placeholders)
+  * [Likes](https://github.com/BentoBoxWorld/Likes/wiki/Placeholders)
