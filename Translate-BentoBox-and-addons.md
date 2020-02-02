@@ -11,7 +11,7 @@
 | :x: | [Hungarian](https://gitlocalize.com/repo/2855/hu/src/main/resources/locales) | `hu` | ![gitlocalized](https://gitlocalize.com/repo/2855/hu/badge.svg) |
 | :x: | [Indonesian](https://gitlocalize.com/repo/2855/id/src/main/resources/locales) | `id` | ![gitlocalized](https://gitlocalize.com/repo/2855/id/badge.svg) |
 | :heavy_check_mark: | [Italian](https://gitlocalize.com/repo/2855/it/src/main/resources/locales) | `it` | ![gitlocalized](https://gitlocalize.com/repo/2855/it/badge.svg) |
-| :x: | [Japanese](https://gitlocalize.com/repo/2855/jp/src/main/resources/locales) | `jp` | ![gitlocalized](https://gitlocalize.com/repo/2855/jp/badge.svg) |
+| :heavy_check_mark: | [Japanese](https://gitlocalize.com/repo/2855/ja/src/main/resources/locales) | `ja` | ![gitlocalized](https://gitlocalize.com/repo/2855/ja/badge.svg) |
 | :x: | [Korean](https://gitlocalize.com/repo/2855/ko/src/main/resources/locales) | `ko` | ![gitlocalized](https://gitlocalize.com/repo/2855/ko/badge.svg) |
 | :heavy_check_mark: | [Latvian](https://gitlocalize.com/repo/2855/lv/src/main/resources/locales) | `lv` | ![gitlocalized](https://gitlocalize.com/repo/2855/lv/badge.svg) |
 | :heavy_check_mark: | [Polish](https://gitlocalize.com/repo/2855/pl/src/main/resources/locales) | `pl` | ![gitlocalized](https://gitlocalize.com/repo/2855/pl/badge.svg) |
