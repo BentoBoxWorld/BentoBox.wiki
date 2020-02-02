@@ -2,7 +2,7 @@
 
 | Available | Language | Language code | Progress |
 | --- | ---------- | --- | ----------- |
-| :heavy_check_mark: | English | `en` | 100% (Default) |
+| :heavy_check_mark: | English (United States) | `en-US` | 100% (Default) |
 | :heavy_check_mark: | [German](https://gitlocalize.com/repo/2855/de/src/main/resources/locales) | `de` | ![gitlocalized](https://gitlocalize.com/repo/2855/de/badge.svg) |
 | :heavy_check_mark: | [French](https://gitlocalize.com/repo/2855/fr/src/main/resources/locales) | `fr` | ![gitlocalized](https://gitlocalize.com/repo/2855/fr/badge.svg) |
 | :heavy_check_mark: | [Italian](https://gitlocalize.com/repo/2855/it/src/main/resources/locales) | `it` | ![gitlocalized](https://gitlocalize.com/repo/2855/it/badge.svg) |
