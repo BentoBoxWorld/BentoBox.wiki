@@ -26,11 +26,4 @@
 wip
 
 ## Addons
-https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery
-https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery
-https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery
-https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery
-https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery
-https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery
-https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery
-https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery
+wip
