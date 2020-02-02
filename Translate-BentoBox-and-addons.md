@@ -32,7 +32,7 @@ wip
 - [SkyGrid]()
 - [Biomes](https://github.com/BentoBoxWorld/Biomes/wiki/Translate-Biomes)
 - [Border]()
-- [Cauldron Witchery](https://github.com/BentoBoxWorld/CauldronWitchery)
+- [Cauldron Witchery](https://github.com/BentoBoxWorld/CauldronWitchery/wiki/Translate-CauldronWitchery)
 - [Challenges](https://github.com/BentoBoxWorld/Challenges/wiki/Translate-Challenges)
 - [Chat]()
 - [Control Panel](https://github.com/BentoBoxWorld/ControlPanel/wiki/Translate-ControlPanel)
