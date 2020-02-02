@@ -26,4 +26,25 @@
 wip
 
 ## Addons
-wip
+- [AcidIsland]()
+- [BSkyBlock]()
+- [CaveBlock](https://github.com/BentoBoxWorld/CaveBlock/wiki/Translate-CaveBlock)
+- [SkyGrid]()
+- [Biomes](https://github.com/BentoBoxWorld/Biomes/wiki/Translate-Biomes)
+- [Border]()
+- [Cauldron Witchery](https://github.com/BentoBoxWorld/CauldronWitchery)
+- [Challenges](https://github.com/BentoBoxWorld/Challenges/wiki/Translate-Challenges)
+- [Chat]()
+- [Control Panel](https://github.com/BentoBoxWorld/ControlPanel/wiki/Translate-ControlPanel)
+- [Dimensional Trees]()
+- [ExtraMobs]()
+- [Greenhouses]()
+- [IslandFly]()
+- [InvSwitcher]()
+- [Level]()
+- [Likes](https://github.com/BentoBoxWorld/Likes/wiki/Translate-Likes)
+- [Limits]()
+- [MagicCobblestoneGenerator](https://github.com/BentoBoxWorld/MagicCobblestoneGenerator/wiki/Translate-MagicCobblestoneGenerator)
+- [TwerkingForTrees]()
+- [VoidPortals](https://github.com/BentoBoxWorld/VoidPortals/wiki/Translate-VoidPortals)
+- [Warps]()
