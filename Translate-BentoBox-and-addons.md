@@ -40,7 +40,7 @@ wip
 - ~[ExtraMobs](#Addons)~
 - [Greenhouses](https://github.com/BentoBoxWorld/Greenhouses/wiki/Translate-Greenhouses)
 - [IslandFly](https://github.com/BentoBoxWorld/IslandFly/wiki/Translate-IslandFly)
-- ~[InvSwitcher](https://github.com/BentoBoxWorld/InvSwitcher/wiki/)~
+- ~[InvSwitcher](#Addons)~
 - [Level](https://github.com/BentoBoxWorld/Level/wiki/Translate-Level)
 - [Likes](https://github.com/BentoBoxWorld/Likes/wiki/Translate-Likes)
 - [Limits](https://github.com/BentoBoxWorld/Limits/wiki/Translate-Limits)
