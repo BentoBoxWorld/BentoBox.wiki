@@ -27,3 +27,4 @@
 - [Creating a Game Mode Add-on](https://github.com/BentoBoxWorld/BentoBox/wiki/Creating-a-Game-Mode)
 - [Built-in Commands](https://github.com/BentoBoxWorld/BentoBox/wiki/Built-in-Commands)
 - [Javadocs](https://bentoboxworld.github.io/BentoBox)
+- [Plans](https://github.com/BentoBoxWorld/BentoBox/wiki/Planning-wiki)
