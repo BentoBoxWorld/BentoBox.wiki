@@ -31,6 +31,13 @@ Minimum required versions:
 * MongoDB versions 3.6 or later
 * SQLite versions 3.28 or later
 
+## How do I start writing addons for BentoBox? Is there an API?
+
+Yes, there is definitely an API! Writing addons is very similar to writing plugins except there is a lot more API available for things like teams, protections, commands, panels and pasting.
+
+Look at the [Getting started with addons](https://github.com/BentoBoxWorld/BentoBox/wiki/Getting-started-with-Addons) page.
+
+
 # Multilingual
 
 Some pages of this Wiki are available in the following languages:
