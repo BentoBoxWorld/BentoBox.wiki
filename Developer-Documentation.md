@@ -7,3 +7,6 @@ Javadocs are here: https://bentoboxworld.github.io/BentoBox/
 
 The core API package is world.bentobox.bentobox.api.*. Methods in those packages are kept as stable as possible over the long term. Methods and classes outside of the api package may change a lot or more frequently.
 
+# Example Addon
+
+@BONNe maintains an example addon here: https://github.com/BONNePlayground/ExampleAddon
