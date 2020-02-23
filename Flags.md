@@ -5,7 +5,7 @@ Flags are island settings that are similar to [WorldGuard's region flags](https:
 ## Here is a list of what they do
 (Updated Aug 16, 2019)
 
-* ANIMAL_SPAWN: Toggles animal spawning
+* ANIMAL_SPAWN: Active = animals can spawn. Disabled: Animals cannot spawn
 * ANVIL: Toggle interaction with Anvils
 * ARMOR_STAND: Toggles interaction with Armor stands
 * BEACON: Toggles interaction with Beacons
@@ -77,7 +77,7 @@ Flags are island settings that are similar to [WorldGuard's region flags](https:
 * OBSIDIAN_SCOOPING: Allow obsidian to be scooped up with an empty bucket back into lava. Protects newbies. Reduces resets.
 * OFFLINE_GROWTH: When disabled, plants will not grow on islands when all members are offline. May help reduce lag.
 * OFFLINE_REDSTONE: When disabled, redstone will not operate on islands when all members are offline. May help reduce lag.
-* PISTON_PUSH: Allow pistons to push blocks outside island. Can prevent piston fliers.
+* PISTON_PUSH: When active, prevents pistons to push blocks outside island. Can prevent piston fliers.
 * PLACE_BLOCKS: Toggle placing
 * POTION_THROWING: Toggle throwing potions. This includes splash and lingering potions.
 * NETHER_PORTAL: Toggle use
