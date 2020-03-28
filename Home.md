@@ -1,3 +1,14 @@
+# All BentoBox Documentation is Moving to ReadTheDocs!
+
+Start reading: [https://docs.bentobox.world](https://docs.bentobox.world)
+
+
+
+***
+
+
+
+
 # Welcome to the BentoBox wiki!
 
 BentoBox is a platform plugin for island-style games like AcidIsland or BSkyBlock. It provides features such a island creation, team management, protection, etc.
